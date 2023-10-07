@@ -23,3 +23,6 @@ Este projeto irá consistir em 7 sprints:
 * Sprint06 - **Dev sprint**
 
 * Sprint07 - **Dev sprint**
+
+## Nota:
+Os diagramas UML foram criados com recurso ao [Visual Paradigm](https://www.visual-paradigm.com/).
