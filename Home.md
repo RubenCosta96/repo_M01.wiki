@@ -9,5 +9,5 @@ O objetivo deste projeto é desenvolver um software de solução que facilita o 
 
 It will consist of 7 sprints:
 
-* Sprint01 — [Visão do Projeto](SP01.md)
+* Sprint01 — [Visão do Projeto](Sprint01.md)
 
