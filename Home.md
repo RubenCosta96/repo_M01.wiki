@@ -8,7 +8,18 @@ O objetivo deste projeto é desenvolver um software de solução que facilita o 
 ![HomeCare Solutions](https://github.com/RubenCosta96/AMS/assets/120483588/10fbd442-b9ee-48ed-a619-5d41cb0488a3)
 
 
-It will consist of 7 sprints:
+Este projeto irá consistir em 7 sprints:
 
-* Sprint01 — [Visão do Projeto](Sprint01.md)
+* Sprint01 — [Visão do Produto](Sprint01.md)
 
+* Sprint02 - **Definição do negócio**
+
+* Sprint03 - **Definição dos requisitos**
+
+* Sprint04 - **Planeamento inicial do projeto**
+
+* Sprint05 - **Dev sprint**
+
+* Sprint06 - **Dev sprint**
+
+* Sprint07 - **Dev sprint**
