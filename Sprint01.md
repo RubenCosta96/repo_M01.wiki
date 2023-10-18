@@ -33,7 +33,7 @@ A participação de várias partes interessadas é crucial para o sucesso da pla
 
 O diagrama de contexto ilustra os principais componentes e utilizadores envolvidos na plataforma de Serviços de Manutenção Residencial.
 
-![Diagrama do contexto](https://github.com/RubenCosta96/AMS/assets/120483588/a744d1d9-4f59-4f14-aa91-1e228ce07208)
+![Diagrama do contexto](https://github.com/RubenCosta96/repo_M01/assets/120483588/d9a971db-dbc0-4344-b60d-1d3f648ded82)
 
 ## Atores
 O sistema envolverá quatro atores principais:
