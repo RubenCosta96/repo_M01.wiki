@@ -12,7 +12,7 @@ Este projeto irá consistir em 7 sprints:
 
 * Sprint01 - [Visão do Produto](Sprint01.md)
 
-* Sprint02 - **Definição do negócio**
+* Sprint02 - **[Definição do negócio](Sprint02.md)**
 
 * Sprint03 - **Definição dos requisitos**
 
