@@ -10,7 +10,7 @@ O objetivo deste projeto é desenvolver um software de solução que facilita o 
 
 Este projeto irá consistir em 7 sprints:
 
-* Sprint01 - **[Visão do Produto](Sprint01_-_Visão_do_Produto.md)**
+* Sprint01 - **[Visão do Produto](Sprint01.md)**
 
 * Sprint02 - **[Definição do negócio](Sprint02.md)**
 
