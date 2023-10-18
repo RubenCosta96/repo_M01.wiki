@@ -10,19 +10,19 @@ O objetivo deste projeto é desenvolver um software de solução que facilita o 
 
 Este projeto irá consistir em 7 sprints:
 
-* Sprint01 - [Visão do Produto](Sprint01.md)
+* Sprint01 - **[Visão do Produto](Sprint01.md)**
 
 * Sprint02 - **[Definição do negócio](Sprint02.md)**
 
-* Sprint03 - **Definição dos requisitos**
+* Sprint03 - **[Definição dos requisitos](Sprint03.md)**
 
-* Sprint04 - **Planeamento inicial do projeto**
+* Sprint04 - **[Planeamento inicial do projeto](Sprint04.md)**
 
-* Sprint05 - **Dev sprint**
+* Sprint05 - **[Dev sprint](Sprint05.md)**
 
-* Sprint06 - **Dev sprint**
+* Sprint06 - **[Dev sprint](Sprint06.md)**
 
-* Sprint07 - **Dev sprint**
+* Sprint07 - **[Dev sprint](Sprint07.md)**
 
 ## Nota:
 Os diagramas UML foram criados com recurso ao [Visual Paradigm](https://www.visual-paradigm.com/).
