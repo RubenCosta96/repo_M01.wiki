@@ -10,4 +10,21 @@ Um proprietário requesita um serviço que será analisado e encaminhado para o 
 
 ![ModeloDominio](https://github.com/RubenCosta96/repo_M01/assets/120559063/6744b26e-d7e4-4d92-937f-4e369432ffa9)
 
+## Definições
+
+**Proprietário** -
+
+**Serviço** -
+
+**Propriedade** -
+
+**Prestador de Serviço** -
+
+**Tipo de Área** -
+
+**Recibo** -
+
+**Fatura** - 
+
+
 [Página Inicial](Home)
