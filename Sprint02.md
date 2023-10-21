@@ -15,19 +15,19 @@ Este diagrama de classes realizado em UML tem como objetivo apresentar as entida
 
 ## Definições
 
-**Proprietário** -
+**Proprietário** - Cliente que é o proprietário do imóvel e está em busca dos serviços oferecidos pela empresa.
 
-**Serviço** -
+**Serviço** - A necessidade específica que o proprietário procura satisfazer na empresa, seja relacionada à manutenção, reforma, ou qualquer outro serviço relacionado ao imóvel.
 
-**Propriedade** -
+**Propriedade** -  Imóvel no qual o proprietário deseja realizar um serviço por meio da empresa.
 
-**Prestador de Serviço** -
+**Prestador de Serviço** - Profissional designado pela empresa para efetuar as tarefas e cumprir as demandas de serviço no imóvel do proprietário.
 
-**Tipo de Área** -
+**Tipo de Área** - Uma descrição que especifica a categoria ou a natureza da área na qual o serviço se encaixa.
 
-**Recibo** -
+**Recibo** - Comprovativo de um pagamento ou a realização de uma transação, contendo informações essenciais como datas, valores e detalhes da transação.
 
-**Fatura** - 
+**Fatura** - Documento detalhado emitido pelo prestador de serviços, que lista os itens, quantidades, preços e o valor total devido, geralmente usado para cobranças e fins contábeis.
 
 
 ***
