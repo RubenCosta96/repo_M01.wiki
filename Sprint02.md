@@ -25,7 +25,7 @@ Este diagrama de classes realizado em UML tem como objetivo apresentar as entida
 
 **Prestador de Serviço** - Profissional designado pela empresa para efetuar as tarefas e cumprir as demandas de serviço no imóvel do proprietário.
 
-**Tipo de Área** - Uma descrição que especifica a categoria ou a natureza da área na qual o serviço se encaixa.
+**Tipo de Área** - Descrição que especifica a categoria ou a natureza da área na qual o serviço se encaixa.
 
 **Recibo** - Comprovativo de um pagamento ou a realização de uma transação, contendo informações essenciais como datas, valores e detalhes da transação.
 
