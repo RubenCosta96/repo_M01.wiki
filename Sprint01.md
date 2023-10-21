@@ -1,5 +1,7 @@
 # Projeto de Serviços de Manutenção Residencial
 
+<div align="justify">
+
 Este documento representa a visão para um projeto de Serviços de Manutenção Residencial, fornecendo orientações aos stakeholders sobre o conteúdo de cada secção da documentação do projeto.
 
 ----
