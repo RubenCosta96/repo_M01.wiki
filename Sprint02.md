@@ -19,7 +19,7 @@ Este diagrama de classes realizado em UML tem como objetivo apresentar as entida
 
 **Proprietário** - Cliente que é o proprietário do imóvel e está em busca dos serviços oferecidos pela empresa.
 
-**Serviço** - A necessidade específica que o proprietário procura satisfazer na empresa, seja relacionada à manutenção, reforma, ou qualquer outro serviço relacionado ao imóvel.
+**Serviço** - Necessidade específica que o proprietário procura satisfazer na empresa, seja relacionada à manutenção, reforma, ou qualquer outro serviço relacionado ao imóvel.
 
 **Propriedade** -  Imóvel no qual o proprietário deseja realizar um serviço por meio da empresa.
 
