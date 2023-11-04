@@ -1,5 +1,7 @@
 # Definição de Requisitos
 
+<div align="justify">
+
 ## Modelo de caso de uso
 
 As próximas secções incluem os diagramas de casos de uso e uma breve descrição de cada componente do sistema.
