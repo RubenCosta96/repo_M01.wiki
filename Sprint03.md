@@ -39,7 +39,7 @@ O diagrama seguinte apresenta o caso de uso para a componente de “Painel de Pr
 
 ![PainelPrestador](https://github.com/RubenCosta96/repo_M01/assets/120483584/511e0e05-7b33-4754-837a-5efccdf31b4d)
 
-O caso de uso "Resseção de pagamento" deve ser implementado por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
+O caso de uso "Receção de pagamento" deve ser implementado por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
 
 **UC2.01 - Analise Pedido** - O prestador de serviços analisa o pedido do proprietário.
 
