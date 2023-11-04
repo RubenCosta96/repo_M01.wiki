@@ -2,7 +2,8 @@
 
 ## Modelo de caso de uso
 
-As próximas secções incluem os diagramas de casos de uso e uma breve descrição de cada componente do sistema. 
+As próximas secções incluem os diagramas de casos de uso e uma breve descrição de cada componente do sistema.
+Os diagramas de caso de uso têm como objetivo ilustrar as ações que são desempenhados pelos atores envolvidos no sistema.
 
 ### Caso de uso Pedidos de Serviço(UC1.#)
 
