@@ -9,11 +9,11 @@ Listar Pagamentos - O proprietário vê os pagamentos efetuados.
 Pagamentos Prestação - O proprietário acompanha os seus pagamentos em prestações.
 
 
-[Requisitos técnicos]
+# Requisitos técnicos
 
 Nesta secção vão estar definidas as regras de negócio, requisitos não funcionais e outras restrições. Inclui também requisitos explícitos que a equipa devera implementar no projeto.
 
-### [Regras de negocio]
+# Regras de negocio
 
 As Regras de Negócio desempenham um papel fundamental na tomada de decisões no âmbito empresarial. Estas regras podem evoluir ao longo do tempo e afetar não apenas casos de uso específicos, mas também outras áreas do negócio. Portanto, é crucial reconhecê-las e acompanhar o seu desenvolvimento.
 
@@ -28,7 +28,7 @@ As Regras de Negócio desempenham um papel fundamental na tomada de decisões no
 * **RN05 — Resolução de Disputas** — Os administradores devem resolver disputas entre proprietários e prestadores de serviços.
   
 
-### [Requisitos não funcionais]
+# Requisitos não funcionais
 
 A maioria dos requisitos não funcionais (RNF) estão implícitos nas regras de negocio.
 
@@ -41,7 +41,7 @@ A maioria dos requisitos não funcionais (RNF) estão implícitos nas regras de 
 * **RNF04 — Segurança** — A plataforma deve implementar medidas de segurança, como criptografia para proteger os dados do utilizador e a integridade das transações.
   
 
-### [Pressupostos e Restrições]
+# Pressupostos e Restrições
 
 Todas as restrições e decisões que tenham impacto relevante no projeto deverão ser explicitamente mencionadas e documentadas:
 
