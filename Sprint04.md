@@ -1,3 +1,11 @@
+# Planeamento Inicial do Projeto
+
+## Arquitetura Técnica
+
+
+
+## Preparação do Product Backlog (PB)
+
 |   UC Code   | UC Name     |   Priority  |
 |----------|------| ----------- |
 | UC1.01   | Pedir Serviço|             |
