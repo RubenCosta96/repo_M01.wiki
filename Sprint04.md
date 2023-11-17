@@ -28,3 +28,7 @@
 | UC3.02   | Gestão de contas |             |
 | UC3.03   | Manutenção do software |             |
 | UC3.04   | Listar utilizadores|             |
+
+## Plano do projeto (roadmap)
+
+## Diagrama de Classes
