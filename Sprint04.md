@@ -11,6 +11,9 @@ Estas escolha foram realizadas de forma que a plataforma “HomeCare Solutions�
 
 ## Preparação do Product Backlog (PB)
 
+Neste projeto, o backlog do produto é composto por Casos de Uso (UC) e Fatias de Caso de Uso (UCS), em vez de utilizar Histórias de Utilizador.
+A priorização de CdU consiste na atribuição de um nível de prioridade a cada item do “Product backlog”, sendo de seguida os mesmos organizados por nível de prioridade, de forma que os itens de maior prioridade seja desenvolvidos primeiro. Para essa organização foi utilizada a técnica MoScoW, a mesma utiliza 4 tipos de prioridades: Deve ter (“Must-Have”), Deveria ter (“Should-Have”), Poderia ter (“Could-Have”), Teria/ Não Teria(“Would/Won't”).
+
 |   UC Code   | UC Name     |   Priority  |
 |----------|------| ----------- |
 | UC1.01   | Pedir Serviço|     Must        |
