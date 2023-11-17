@@ -9,14 +9,14 @@
 | UC1.07   | Ver Estado do Serviço|             |
 | UC1.08   | Listar Pagamentos|             |
 | UC1.08   | Pagamento Prestação|             |
-| UC2.01   | Text|             |
-| UC2.02   | Text|             |
-| UC2.03   | Text|             |
-| UC2.04   | Text|             |
-| UC2.05   | Text|             |
-| UC2.06   | Text|             |
-| UC2.07   | Text |             |
-| UC3.01   | Text |             |
-| UC3.02   | Text |             |
-| UC3.03   | Text |             |
-| UC3.04   | Text |             |
+| UC2.01   | Analise Pedido|             |
+| UC2.02   | Recusa Pedido|             |
+| UC2.03   | Envia proposta|             |
+| UC2.04   | Envia contraproposta|             |
+| UC2.05   | Presta serviço|             |
+| UC2.06   | Emite fatura|             |
+| UC2.07   | Emite recibo |             |
+| UC3.01   | Resolução de conflitos |             |
+| UC3.02   | Gestão de contas |             |
+| UC3.03   | Manutenção do software |             |
+| UC3.04   | Listar utilizadores|             |
