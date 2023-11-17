@@ -33,11 +33,14 @@ Estas escolha foram realizadas de forma que a plataforma “HomeCare Solutions�
 
 Temp
 
-Data|Lançamento|Funcionalidades|Sprint_Numero
----|---------|---------|--------
-1/Março|R01|Lançamento Base|SprintX
-11/Fev|R02|Temp2|SprintX
-11/Março|R03|Temp3|SprintX
+Data           | Lançamento  | Funcionalidades                                | Numero_Sprint
+---------------|-------------|------------------------------------------------|----------
+10 de Março    | Versão 1    | Registo de utilizadores, Solicitação de Serviços básicos | 06
+15 de Maio     | Versão 2    | Gestão de Perfis de Utilizadores, Adição de Serviços Avançados | 09
+20 de Julho    | Versão 3    | Sistema de Pagamentos Integrado, Melhorias na Interface | 12
+25 de Setembro | Versão 4    | Avaliações e Comentários, Sistema de Agendamento Avançado | 15
+30 de Novembro | Versão 5    | Relatórios Detalhados, Chat para Comunicação Direta | 18
+
 
 
 ## Diagrama de Classes
