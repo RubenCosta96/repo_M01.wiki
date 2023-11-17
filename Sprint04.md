@@ -31,7 +31,7 @@ Estas escolha foram realizadas de forma que a plataforma “HomeCare Solutions�
 
 ## Plano do projeto (roadmap)
 
-Temp
+Este projeto irá ser lançado em 5 sprints, tendo uma duração prevista de, aproximadamente, 9 meses.
 
 Data           | Lançamento  | Funcionalidades                                | Numero_Sprint
 ---------------|-------------|------------------------------------------------|----------
