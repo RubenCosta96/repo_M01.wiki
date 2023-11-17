@@ -1,3 +1,5 @@
+<div align="justify">
+
 # Planeamento Inicial do Projeto
 
 ## Arquitetura Técnica
