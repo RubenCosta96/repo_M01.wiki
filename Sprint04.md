@@ -29,5 +29,7 @@
 
 ## Diagrama de Classes
 
-![Class Diagram1](https://github.com/RubenCosta96/repo_M01/assets/120483588/d1168532-de1d-45b7-bbbc-71efc7cb3b3a)
+![Diagrama de Classes](https://github.com/RubenCosta96/repo_M01/assets/120483588/ed131502-be6c-4126-ad3d-7a95b35b232c)
+
+
 
