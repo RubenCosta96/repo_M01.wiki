@@ -34,7 +34,7 @@ Temp
 
 Data|Lançamento|Funcionalidades|Sprint_Numero
 ---|---------|---------|--------
-11/Janeiro|R01|Temp1|SprintX
+1/Março|R01|Lançamento Base|SprintX
 11/Fev|R02|Temp2|SprintX
 11/Março|R03|Temp3|SprintX
 
