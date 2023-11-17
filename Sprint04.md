@@ -8,26 +8,22 @@
 
 |   UC Code   | UC Name     |   Priority  |
 |----------|------| ----------- |
-| UC1.01   | Pedir Serviço|             |
-| UC1.02   | Alterar Pedido|             |
-| UC1.03   | Aceitar Proposta|             |
-| UC1.04   | Recusar Proposta|             |
-| UC1.05   | Cancelar Pedido|             |
-| UC1.06   | Ver Lista de Pedidos |             |
-| UC1.07   | Ver Estado do Serviço|             |
-| UC1.08   | Listar Pagamentos|             |
-| UC1.08   | Pagamento Prestação|             |
-| UC2.01   | Analise Pedido|             |
-| UC2.02   | Recusa Pedido|             |
-| UC2.03   | Envia proposta|             |
-| UC2.04   | Envia contraproposta|             |
-| UC2.05   | Presta serviço|             |
-| UC2.06   | Emite fatura|             |
-| UC2.07   | Emite recibo |             |
-| UC3.01   | Resolução de conflitos |             |
-| UC3.02   | Gestão de contas |             |
-| UC3.03   | Manutenção do software |             |
-| UC3.04   | Listar utilizadores|             |
+| UC1.01   | Pedir Serviço|     Must        |
+| UC1.02   | Alterar Pedido|     Should        |
+| UC1.03   | Aceitar Proposta|      Must       |
+| UC1.04   | Recusar Proposta|      Must       |
+| UC1.05   | Cancelar Pedido|      Must       |
+| UC1.06   | Ver Lista de Pedidos |       Should      |
+| UC1.07   | Ver Estado do Serviço|      Could       |
+| UC1.08   | Listar Pagamentos|      Must       |
+| UC1.08   | Pagamento Prestação|       Must      |
+| UC2.03   | Envia proposta|     Must        |
+| UC2.04   | Envia contraproposta|      Could       |
+| UC2.06   | Emite fatura|      Must       |
+| UC2.07   | Emite recibo |      Must       |
+| UC3.02   | Gestão de contas |      Must       |
+| UC3.04   | Listar utilizadores|      Should       |
+
 
 ## Plano do projeto (roadmap)
 
