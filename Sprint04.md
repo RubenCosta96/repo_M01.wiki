@@ -30,4 +30,15 @@ Estas escolha foram realizadas de forma que a plataforma “HomeCare Solutions�
 
 ## Plano do projeto (roadmap)
 
+Temp
+
+Data|Lançamento|Funcionalidades|Sprint_Numero
+---|---------|---------|--------
+11/Janeiro|R01|Temp1|SprintX
+11/Fev|R02|Temp2|SprintX
+11/Março|R03|Temp3|SprintX
+
+
 ## Diagrama de Classes
+
+![Diagrama de Classes](https://github.com/RubenCosta96/repo_M01/assets/120483588/ed131502-be6c-4126-ad3d-7a95b35b232c)
