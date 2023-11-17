@@ -1,8 +1,11 @@
 # Planeamento Inicial do Projeto
 
 ## Arquitetura Técnica
+Os vários componentes funcionais têm requisitos técnicos diferentes. Neste projeto os componentes “Pedidos de Serviço” e “Painel do Prestador de Serviços” necessitam de estar operacionais através de uma plataforma web. Para esse acesso será criado um “web server” utilizando a plataforma apache, o mesmo necessita de utilizar o protocolo “HTTPS” para que seja assegurada a segurança da ligação.
+É também necessário criar um servidor de base de dados, para o efeito será utilizado a plataforma MYSQL.
+Estas escolha foram realizadas de forma que a plataforma “HomeCare Solutions” seja intuitiva, segura e rápida tendo em conta o custo benefício das diversas plataformas disponíveis. 
 
-
+![Desenhofunc](https://github.com/RubenCosta96/repo_M01/assets/120483584/3af5ec27-0350-4d06-99fe-d988bc4de55c)
 
 ## Preparação do Product Backlog (PB)
 
@@ -27,18 +30,4 @@
 
 ## Plano do projeto (roadmap)
 
-Temp
-
-Data|Lançamento|Funcionalidades|Sprint_Numero
----|---------|---------|--------
-11/Janeiro|R01|Temp1|SprintX
-11/Fev|R02|Temp2|SprintX
-11/Março|R03|Temp3|SprintX
-
-
 ## Diagrama de Classes
-
-![Diagrama de Classes](https://github.com/RubenCosta96/repo_M01/assets/120483588/ed131502-be6c-4126-ad3d-7a95b35b232c)
-
-
-
