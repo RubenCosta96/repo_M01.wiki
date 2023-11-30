@@ -104,11 +104,11 @@ Cada história de usuário forma um item de trabalho que tem valor claro para o 
 ### Planeamento do Sprint
 
 
-UC | US | Fluxos | Estimativa
---- | --- | --- | --- | ---
-1.1 Pagamento de Prestação|1.1a Identificar necessidade de pagamento |FB |1d
-1.1 Pagamento de Prestação|1.1b Selecionar método de pagamento |FB, A2|1d
-1.1 Pagamento de Prestação|1.1c Saldo insuficiente |FB, A3|2h
+|UC | US | Fluxos | Estimativa| 5th SB |
+|--- | --- | --- | --- | ---| ---|
+|1.1 Pagamento de Prestação|1.1a Identificar necessidade de pagamento |FB |1d|x|
+|1.1 Pagamento de Prestação|1.1b Selecionar método de pagamento |FB, A2|1d| |
+|1.1 Pagamento de Prestação|1.1c Saldo insuficiente |FB, A3|2h|x|
 
 ### Testes de Aceitação para US1.08a Identificar necessidade de pagamento
 
