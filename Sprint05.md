@@ -74,10 +74,13 @@ As maquetes de interface ajudam a compreender melhor as funcionalidades a serem 
 
 A próxima figura apresenta a maquete para o caso de uso "Pedir Serviço". O utilizador acederá ao sistema de pedidos de serviços através da web.
 
+![mockup1 08](https://github.com/RubenCosta96/repo_M01/assets/120483584/f8837103-5427-4d8f-a033-441bd9c96608)
 
 ## Diagrama de estado para o pedido
 
 O pedido pode ter estados diferentes de acordo com o diagrama seguinte. Um pedido aberto pode ser cancelado de acordo com as US1.1c e US1.1d. O pedido apenas é valido apos a sua verificação, caso seja validado o mesmo passa a ser valido, caso contrario é cancelado.
+
+![diagramaEstado](https://github.com/RubenCosta96/repo_M01/assets/120483584/9bcaf19a-afa6-49a8-bfb1-b672ba80a87c)
 
 
 ## Use case: Pagamento Prestação (UC1.08)
