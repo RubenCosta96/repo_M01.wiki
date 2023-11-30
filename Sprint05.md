@@ -84,7 +84,7 @@ O pedido pode ter estados diferentes de acordo com o diagrama seguinte. Um pedid
 
 ### Narrativa do UC1.08
 
-|Fluxo Básico | Fluxos Alternativos|
+|Fluxo Básico | Fluxo Alternativo|
 |-----|-----|
 |1. Identificar necessidade de pagamento | A1. Falha na conexão com o servidor de pagamento|
 |2. Selecionar método de pagamento | A2. Método de pagamento não aceite|
