@@ -84,13 +84,13 @@ O pedido pode ter estados diferentes de acordo com o diagrama seguinte. Um pedid
 
 ### Narrativa do UC1.08
 
-Fluxo Básico | Fluxos Alternativos
------|-----
-1. Identificar necessidade de pagamento | A1. Falha na conexão com o servidor de pagamento
-2. Selecionar método de pagamento | A2. Método de pagamento não aceite
-3. Realizar o pagamento | A3. Saldo insuficiente
-4. Confirmar pagamento realizado com sucesso | A4. Falha na confirmação do pagamento
-5. Receber confirmação do sistema | A5. Falha na confirmação do sistema
+|Fluxo Básico | Fluxos Alternativos|
+|-----|-----|
+|1. Identificar necessidade de pagamento | A1. Falha na conexão com o servidor de pagamento|
+|2. Selecionar método de pagamento | A2. Método de pagamento não aceite|
+|3. Realizar o pagamento | A3. Saldo insuficiente|
+|4. Confirmar pagamento realizado com sucesso | A4. Falha na confirmação do pagamento|
+|5. Receber confirmação do sistema | A5. Falha na confirmação do sistema|
 
 ### User stories para UC1.08
 Cada história de usuário forma um item de trabalho que tem valor claro para o cliente.
