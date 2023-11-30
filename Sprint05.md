@@ -135,10 +135,15 @@ Cada história de usuário forma um item de trabalho que tem valor claro para o 
 
 A próxima figura apresenta o mockup para o caso de uso "Pagamento de prestação". O utilizador consultará a lista de pagamentos através de um browser. A lista de pagamentos irá apresentar a quantidade de pedidos que o cliente tem no momento, podendo estes variar entre os seguintes estados "Concluído", "Em Execução" e "Por Iniciar". Os pedidos que ainda não estão concluídos não têm a opção de pagamento disponível, apresentando-se o botão "Pagamento de prestação" desabilitado.
 
+![UC1 08](https://github.com/RubenCosta96/repo_M01/assets/120483588/8339c312-37f5-432d-8f42-e2ad7e73033d)
+
+
+
 ## Diagrama de Estado para o Pagamento de Prestação
 
 Um pagamento de uma prestação pode apresentar diferentes estados tendo em conta o diagrama de estado apresentado na figura abaixo. O pagamento pode ser cancelado pelo proprietário como referido no UC1.05. Um pagamento tem a possibilidade de falhar no momento do pagamento, o qual irá atualizar o seu estado para "Falha no pagamento" e automaticamente passar ao estado "Por pagar" por consequência dessa falha, em caso do pagamento ser efetuado com o sucesso o mesmo será dado como concluído.
 
+![DEstado_UC1 08](https://github.com/RubenCosta96/repo_M01/assets/120483588/7d910e58-6ed4-44d1-91fa-30e7d71fc506)
 
 
 ### Narrativa do UC2.03 - Envia Proposta
