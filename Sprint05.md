@@ -199,3 +199,5 @@ A próxima figura apresenta o mockup para o caso de uso "Envio de proposta". O p
 
 
 ## Diagrama de Estado para o Envio da Proposta
+
+![DEstado_UC2 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/7ca4876c-3ce1-4886-96ca-4e497915df84)
