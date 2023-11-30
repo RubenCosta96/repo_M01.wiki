@@ -168,15 +168,15 @@ A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso qu
 | 2.03 | 2.3d Anexa documentos      | BF, A3  | 2d         |       |
 | 2.03 | 2.3e Cancela envio         | A4      | 4h         |       |
 
-## Testes de Aceitação para US2.3a Envia proposta (Envia Proposta)
-1. Preencher o formulário de proposta e submetê-lo.
-2. Verificar que a proposta submetida está associada ao prestador de serviços correto.
-3. Confirmar que os detalhes da proposta estão corretos.
-4. Verificar se os documentos anexados foram carregados com sucesso.
-5. Garantir que o processo de submissão atualiza a data e hora.
+### Testes de Aceitação para US2.3a Envia proposta (Envia Proposta)
+- Preencher o formulário de proposta e submetê-lo.
+- Verificar que a proposta submetida está associada ao prestador de serviços correto.
+- Confirmar que os detalhes da proposta estão corretos.
+- Verificar se os documentos anexados foram carregados com sucesso.
+- Garantir que o processo de submissão atualiza a data e hora.
 
-## Testes de Aceitação para US2.3b Salva como rascunho (Envia Proposta)
-1. Preencher o formulário de proposta e salvá-lo como rascunho.
-2. Aceder ao rascunho salvo e confirmar que os dados estão retidos.
-3. Editar o rascunho e verificar se as alterações são refletidas.
-4. Guardar o rascunho novamente e garantir que a data e hora são atualizados.
+### Testes de Aceitação para US2.3b Salva como rascunho (Envia Proposta)
+- Preencher o formulário de proposta e salvá-lo como rascunho.
+- Aceder ao rascunho salvo e confirmar que os dados estão retidos.
+- Editar o rascunho e verificar se as alterações são refletidas.
+- Guardar o rascunho novamente e garantir que a data e hora são atualizados.
