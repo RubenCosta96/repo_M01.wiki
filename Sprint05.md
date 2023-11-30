@@ -29,7 +29,7 @@ A tabela seguinte inclui todas as histórias do utilizador dos casos de uso que 
 
 
 
-|   UC    |  Historia Utilizador     |   Fluxos  |  Estimativa  |  5th SB  |
+|   UC    |  História Utilizador     |   Fluxos  |  Estimativa  |  5th SB  |
 |----------|------|-------|------|------|
 | 1.1 Pedir Serviço |1.1a Pedido de serviço padrão | FB  | 4d | x |
 | 1.1 Pedir Serviço |1.1b Pedido de serviço com prestador preferencial | FB, A1| 2d | x |
@@ -66,11 +66,11 @@ A tabela seguinte inclui todas as histórias do utilizador dos casos de uso que 
 -   Verificar se o pedido foi descartado corretamente.
 -   Verificar se o utilizador foi notificado com o motivo de o pedido ser descartado.
 
-## mockups da interface
+## Mockups da interface
 
 As maquetes de interface ajudam a compreender melhor as funcionalidades a serem criadas.
 
-### mockups para o UC1.01
+### Mockups para o UC1.01
 
 A próxima figura apresenta a maquete para o caso de uso "Pedir Serviço". O utilizador acederá ao sistema de pedidos de serviços através da web.
 
@@ -104,7 +104,7 @@ Cada história de usuário forma um item de trabalho que tem valor claro para o 
 ### Planeamento do Sprint
 
 
-|UC | US | Fluxos | Estimativa| 5th SB |
+|UC | História Utilizador | Fluxos | Estimativa| 5th SB |
 |--- | --- | --- | --- | --- |
 |1.1 Pagamento de Prestação|1.1a Identificar necessidade de pagamento |FB |1d|x|
 |1.1 Pagamento de Prestação|1.1b Selecionar método de pagamento |FB, A2|1d| |
@@ -141,7 +141,7 @@ Um pagamento de uma prestação pode apresentar diferentes estados tendo em cont
 
 
 
-# Narrativa do UC2.03 - Envia Proposta
+### Narrativa do UC2.03 - Envia Proposta
 
 |   Fluxo Básico   | Fluxo Alternativo     |
 |----------|------|
@@ -160,7 +160,7 @@ Um pagamento de uma prestação pode apresentar diferentes estados tendo em cont
 ## Planeamento da Sprint
 A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso que foram decompostos anteriormente. BF refere-se ao Fluxo Básico, e A# refere-se aos fluxos alternativos. O 3º Backlog da Sprint (SB) incluirá as UCs marcadas com "X".
 
-| UC   | História do Utilizador    | Fluxos  | Estimativa | 3º SB |
+| UC   | História do Utilizador    | Fluxos  | Estimativa | 5th SB |
 |------|---------------------------|---------|------------|-------|
 | 2.03 | 2.3a Envia proposta        | BF      | 3d         | X     |
 | 2.03 | 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
