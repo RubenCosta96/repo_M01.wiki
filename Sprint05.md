@@ -143,17 +143,12 @@ Um pagamento de uma prestação pode apresentar diferentes estados tendo em cont
 
 # Narrativa do UC2.03 - Envia Proposta
 
-**Fluxo Básico:**
-1. O prestador de serviços seleciona "Envia Proposta".
-2. Preenche os detalhes da proposta, destacando o tipo de serviço.
-3. Anexa documentos relevantes que suportam a proposta.
-4. Revê e confirma o envio da proposta.
-
-**Fluxos Alternativos:**
-- A1. Guarda a proposta como rascunho.
-- A2. Edita uma proposta guardada.
-- A3. Anexa documentos adicionais.
-- A4. Cancela o processo de envio.
+|   Fluxo Básico   | Fluxo Alternativo     |
+|----------|------|
+| 1. O prestador de serviços seleciona "Envia Proposta". | A1. Guarda a proposta como rascunho. |
+| 2. Preenche os detalhes da proposta, destacando o tipo de serviço. | A2. Edita uma proposta guardada. |
+| 3. Anexa documentos relevantes que suportam a proposta. | A3. Anexa documentos adicionais. |
+| 4. Revê e confirma o envio da proposta. | A4. Cancela o processo de envio. |
 
 ## Histórias do Utilizador para UC2.03
 - **US2.3a** Como prestador de serviços, quero enviar uma proposta ao cliente para apresentar as minhas condições sobre o serviço.
