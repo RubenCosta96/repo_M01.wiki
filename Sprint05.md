@@ -80,6 +80,66 @@ A próxima figura apresenta a maquete para o caso de uso "Pedir Serviço". O uti
 O pedido pode ter estados diferentes de acordo com o diagrama seguinte. Um pedido aberto pode ser cancelado de acordo com as US1.1c e US1.1d. O pedido apenas é valido apos a sua verificação, caso seja validado o mesmo passa a ser valido, caso contrario é cancelado.
 
 
+## Use case: Pagamento Prestação (UC1.08)
+
+### Narrativa do UC1.08
+
+Fluxo Básico | Fluxos Alternativos
+-----|-----
+1. Identificar necessidade de pagamento | A1. Falha na conexão com o servidor de pagamento
+2. Selecionar método de pagamento | A2. Método de pagamento não aceite
+3. Realizar o pagamento | A3. Saldo insuficiente
+4. Confirmar pagamento realizado com sucesso | A4. Falha na confirmação do pagamento
+5. Receber confirmação do sistema | A5. Falha na confirmação do sistema
+
+### User stories para UC1.08
+Cada história de usuário forma um item de trabalho que tem valor claro para o cliente.
+
+**US1.08a** Como utilizador, pretendo efetuar o pagamento de uma prestação para manutenção residencial, de forma a garantir a continuidade do serviço.
+
+**US1.08b** Como utilizador, pretendo selecionar o método de pagamento para a prestação, de forma a utilizar a opção mais conveniente para mim, mesmo que este método não seja aceite.
+
+**US1.08c** Como utilizador, pretendo efetuar o pagamento mesmo que não tenha saldo suficiente, de forma a evitar atrasos no serviço de manutenção.
+
+### Planeamento do Sprint
+
+
+UC | US | Fluxos | Estimativa
+--- | --- | --- | --- | ---
+1.1 Pagamento de Prestação|1.1a Identificar necessidade de pagamento |FB |1d
+1.1 Pagamento de Prestação|1.1b Selecionar método de pagamento |FB, A2|1d
+1.1 Pagamento de Prestação|1.1c Saldo insuficiente |FB, A3|2h
+
+### Testes de Aceitação para US1.08a Identificar necessidade de pagamento
+
+* Tentar identificar a necessidade de pagamento sem conexão com o servidor de pagamento.
+* Testar diferentes métodos de pagamento.
+* Verificar se o pagamento foi corretamente registado para o utilizador.
+* Verificar se o sistema atualizou corretamente o saldo do utilizador.
+
+### Testes de Aceitação para US1.08b Selecionar método de pagamento
+
+* Tentar diferentes métodos de pagamento para garantir a aceitação.
+* Verificar se o sistema lida adequadamente com métodos de pagamento não aceites.
+* Confirmar se o utilizador pode selecionar com sucesso o método desejado.
+
+### Testes de Aceitação para US1.08c Saldo insuficiente
+
+* Tentar efetuar um pagamento quando o saldo da conta é zero.
+* Tentar efetuar um pagamento com um saldo ligeiramente insuficiente.
+* Efetuar um pagamento quando o saldo da conta é insuficiente, mas permitindo um pagamento extra.
+
+## Mockups da interface
+
+### Mockup para o US1.08
+
+A próxima figura apresenta o mockup para o caso de uso "Pagamento de prestação". O utilizador consultará a lista de pagamentos através de um browser. A lista de pagamentos irá apresentar a quantidade de pedidos que o cliente tem no momento, podendo estes variar entre os seguintes estados "Concluído", "Em Execução" e "Por Iniciar". Os pedidos que ainda não estão concluídos não têm a opção de pagamento disponível, apresentando-se o botão "Pagamento de prestação" desabilitado.
+
+## Diagrama de Estado para o Pagamento de Prestação
+
+Um pagamento de uma prestação pode apresentar diferentes estados tendo em conta o diagrama de estado apresentado na figura abaixo. O pagamento pode ser cancelado pelo proprietário como referido no UC1.05. Um pagamento tem a possibilidade de falhar no momento do pagamento, o qual irá atualizar o seu estado para "Falha no pagamento" e automaticamente passar ao estado "Por pagar" por consequência dessa falha, em caso do pagamento ser efetuado com o sucesso o mesmo será dado como concluído.
+
+
 
 Narrativa do UC2.03 - Envia Proposta
 
