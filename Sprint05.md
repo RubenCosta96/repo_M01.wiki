@@ -185,3 +185,12 @@ A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso qu
 - Aceder ao rascunho salvo e confirmar que os dados estão retidos.
 - Editar o rascunho e verificar se as alterações são refletidas.
 - Guardar o rascunho novamente e garantir que a data e hora são atualizados.
+
+## Mockups da interface
+
+### Mockup para o US2.03
+
+![UC2 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/f1d7b48e-5fd8-4b7f-8c4c-7bd0cac52eb8)
+
+
+## Diagrama de Estado para o Envio da Proposta
