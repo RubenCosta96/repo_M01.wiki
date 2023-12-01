@@ -201,4 +201,5 @@ A próxima figura apresenta o mockup para o caso de uso "Envio de proposta". O p
 ## Diagrama de Estado para o Envio da Proposta
 
 Uma nova proposta pode apresentar diferentes estados tendo em conta o diagrama de estado apresentado na figura abaixo. Inicialmente é criada uma nova proposta cujo o seu estado é "Proposta em Preparação", a qual após enviada pelo prestador passa para o estado "Proposta Enviada". A mesma pode ser cancelada pelo prestador de serviços como referido no UC2.03 a qual irá então apresentar o estado "Proposta Cancelada". A proposta caso enviada e vista pelo cliente a mesma passa para "Proposta Por Analisar" até ao mesmo aceitar ou recusar, podendo entao está apresentar o estado "Proposta Aceite" ou "Proposta Não Aceite" dependendo da resposta do cliente, a qual irá ser dada como concluído o processo de envio da proposta.
+
 ![DEstado_UC2 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/7ca4876c-3ce1-4886-96ca-4e497915df84)
