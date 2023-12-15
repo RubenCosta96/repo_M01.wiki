@@ -51,7 +51,7 @@ A próxima figura apresenta a maquete para o caso de uso "Aceita Proposta". O ut
 
 ![UC1 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/7feb95b8-45e0-4a88-8d80-3ce774f77f8f)
 
-## UC2.03 - Envio de Proposta
+## Use Case: Envio de Proposta (UC2.03)
 
 ### Narrativa do UC2.03
 
@@ -60,17 +60,15 @@ A próxima figura apresenta a maquete para o caso de uso "Aceita Proposta". O ut
 | 1. Enviar proposta | A1. Proposta inválida          |
 
 
-## Propostas de Desenvolvimento para UC2.03
-
-Cada proposta de desenvolvimento representa uma ideia de trabalho valiosa para a equipa.
+### User stories para UC2.03
 
 **US2.03a** Como prestador de serviços, desejo enviar uma proposta para o utilizador, a de modo a apresentar condições do serviço e preços.
 
 **US2.03b** Como prestador de serviços, desejo garantir que a proposta inclua detalhes específicos, como escopo do projeto e prazos de entrega.
 
-**US2.03c** Como prestador de serviços, desejo identificar qualquer informação ausente ou inconsistência na proposta antes de enviá-la ao utilizador.
+**US2.03c** Como prestador de serviços, desejo identificar qualquer informação ausente ou inconsistência na proposta antes de enviá-la ao proprietário.
 
-### Planejamento da Sprint
+### Planeamento da Sprint
 
 A tabela abaixo apresenta todas as propostas de desenvolvimento para os casos de uso que foram previamente analisados. O BF representa o Fluxo Básico e A# representa os fluxos alternativos. O 3º Sprint Backlog (SB) incluirá os UCs marcados com "X".
 
