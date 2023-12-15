@@ -28,3 +28,18 @@ A tabela abaixo apresenta todas as propostas de desenvolvimento para os casos de
 | 2.03 Envio de Proposta | US2.03a Enviar Proposta | BF                               | 6h         | X     |
 | 2.03 Envio de Proposta | US2.03b Detalhes Específicos na Proposta | BF                    | 2d         |       |
 | 2.03 Envio de Proposta | US2.03c Verificação de Informações | BF                        | 1d   
+
+### Testes de Aceitação para US2.03a
+
+-   Validar o envio da proposta com diferentes configurações.
+-   Confirmar a inclusão correta dos serviços e preços na proposta.
+
+### Testes de Aceitação para US2.03b
+
+-   Garantir que os detalhes específicos, como escopo e prazos, estão presentes.
+-   Verificar a consistência das informações na proposta.
+
+### Testes de Aceitação para US2.03c
+
+-   Identificar qualquer informação ausente ou inconsistência na proposta.
+-   Assegurar que a verificação de informações seja realizada antes do envio da proposta.
