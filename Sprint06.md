@@ -37,10 +37,21 @@ A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que 
 -   Tentar recusar uma proposta e verificar se o sistema trata a recusa corretamente.
 -   Garantir que a recusa é registrada e comunicada de maneira clara.
 
+## Mockups da interface
+
+As maquetes de interface ajudam a compreender melhor as funcionalidades a serem criadas.
+
+### Mockups para o UC1.03
+
+A próxima figura apresenta a maquete para o caso de uso "Aceita Proposta". O utilizador acederá ao sistema de pedidos de serviços através da web.
+
+![image](https://github.com/RubenCosta96/repo_M01/assets/120483588/6d6d197a-bb64-44be-961c-cd271e5a252a)
+
+## Diagrama de sequência para a Aceitação de proposta
+
+![UC1 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/7feb95b8-45e0-4a88-8d80-3ce774f77f8f)
 
 ## UC2.03 - Envio de Proposta
-
-A seguir, detalhes sobre o UC 2.03.
 
 ### Narrativa do UC2.03
 
