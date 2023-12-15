@@ -77,7 +77,7 @@ A tabela abaixo apresenta todas as propostas de desenvolvimento para os casos de
 | UC                | Proposta de Desenvolvimento        | Fluxos                           | Estimativa | 5º SB |
 |-------------------|-----------------------------------|----------------------------------|------------|-------|
 | 2.03 Envio de Proposta | US2.03a Enviar Proposta | BF                               | 6h         | X     |
-| 2.03 Envio de Proposta | US2.03b Detalhes Específicos na Proposta | BF                    | 2d         |       |
+| 2.03 Envio de Proposta | US2.03b Detalhes Específicos na Proposta | BF                    | 2d         | X      |
 | 2.03 Envio de Proposta | US2.03c Verificação de Informações | BF                        | 1d   
 
 ### Testes de Aceitação para US2.03a
@@ -90,7 +90,12 @@ A tabela abaixo apresenta todas as propostas de desenvolvimento para os casos de
 -   Garantir que os detalhes específicos, como escopo e prazos, estão presentes.
 -   Verificar a consistência das informações na proposta.
 
-### Testes de Aceitação para US2.03c
+## Mockups da interface
 
--   Identificar qualquer informação ausente ou inconsistência na proposta.
--   Assegurar que a verificação de informações seja realizada antes do envio da proposta.
+As maquetes de interface ajudam a compreender melhor as funcionalidades a serem criadas.
+
+### Mockups para o UC2.03
+
+A próxima figura apresenta a maquete para o caso de uso "Enviar Proposta". O utilizador acederá ao sistema de pedidos de serviços através da web.
+
+![image](https://github.com/RubenCosta96/repo_M01/assets/120483588/7b57e2fc-f1fc-4307-9da7-092b4fa586ea)
