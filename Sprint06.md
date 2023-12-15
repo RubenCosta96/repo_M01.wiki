@@ -1,4 +1,44 @@
-### UC2.03 - Envio de Proposta
+#  Planeamento e desenvolvimento de sprint
+Durante o planeamento do sprint, os casos de uso de maior prioridade são detalhados através do desenvolvimento de narrativas. Para preparar o próximo sprint, as UC são divididas em histórias de utilizadores. Para cada caso de uso, o conjunto de histórias de utilizador deve completar o comportamento completo do caso de uso. Este documento também apresenta os artefactos de design de projeto desenvolvidos para apoiar o desenvolvimento de software. Considerando a UC de alta prioridade na tabela de priorização, foi selecionada a UC do aceitamento da proposta (UC1.03) e envio da proposta (UC2.03).
+
+## Use Case: Aceita Proposta (UC1.03)
+
+### Narrativa do UC1.03
+
+|   Fluxo Básico   | Fluxo Alternativo     |
+|----------|------|
+| 1 Proprietário verifica proposta recebida  | A1. Proprietário recusa proposta |
+| 2 Proprietário aceita a proposta   | A2. |
+
+### User stories para UC1.03
+Cada História de Utilizador forma um item de trabalho que tem um valor claro para o proprietário.
+
+**US1.03a**  Como proprietário, quero verificar a proposta recebida para decidir sobre sua aceitação.
+**US1.03b**  Como proprietário, quero recusar uma proposta que não atenda aos requisitos ou expectativas.
+**US1.03c**  Como proprietário, quero aceitar uma proposta que atenda aos requisitos e expectativas.
+
+### Planeamento da Sprint
+A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
+
+|   UC    |  História de Utilizador     |   Fluxos  |  Estimativa  |  5th SB  |
+|----------|------|-------|------|------|
+| 1.03 Aceitar Proposta |1.03a Verificação da Proposta | FB  | 2d | x |
+| 1.03 Aceitar Proposta |1.03b Recusa da Proposta | A1  | 3d | x |
+| 1.03 Aceitar Proposta |1.03c Aceitação da Proposta | A2 | 3d |  |
+
+### Testes de Aceitação para US1.03a Verificação da Proposta
+
+-   Garantir que o proprietário pode visualizar todas as informações relevantes da proposta.
+-   Verificar se o sistema apresenta adequadamente os detalhes da proposta.
+-   Testar diferentes formatos de propostas para garantir compatibilidade.
+
+### Testes de Aceitação para US1.03b Recusa da Proposta
+
+-   Tentar recusar uma proposta e verificar se o sistema trata a recusa corretamente.
+-   Garantir que a recusa é registrada e comunicada de maneira clara.
+
+
+## UC2.03 - Envio de Proposta
 
 A seguir, detalhes sobre o UC 2.03.
 
