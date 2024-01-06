@@ -1,3 +1,39 @@
+## Caso de Uso: Listar Pagamento (UC3.02)
+
+Para cada Caso de Uso (UC), é necessário desenvolver a narrativa, detalhá-la em "Histórias de Utilizador" menores e elaborar a lista de testes de aceitação.
+
+### Narrativa do UC1.08
+
+|   Fluxo Básico   | Fluxo Alternativo     |
+|----------|------|
+| 1 Selecionar opção "Listar Pagamentos"  | A1. Seleciona uma pagamento especifico |
+| 2 Mostra lista pagamentos   | A2. Mostra detalhes do pagamento selecionado  |
+
+### User stories para UC1.08
+Cada História de Utilizador forma um item de trabalho que tem um valor claro para o administrador
+
+**US1.08a**  Como propriedade, pretendo listar todos os pagamentos associados à minha conta (efetuados e a efetuar).
+**US3.02b**  Como propriedade, quero aceder às contas dos utilizadores para resolver problemas de acesso.
+
+### Planeamento da Sprint
+A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
+
+|   UC    |  História de Utilizador     |   Fluxos  |  Estimativa  |  5th SB  |
+|----------|------|-------|------|------|
+| 1.08 Listar Pagamento |1.08a Autenticação do Administrador | FB  | 3d | x |
+| 1.08 Listar Pagamento |1.08b Acesso às Contas de Utilizadores | FB  | 2d | x |
+
+### Testes de Aceitação para US1.08a Visualizar todos os pagamentos
+
+-   Verificar se a lista de pagamentos está atualizada e correta.
+-   Testar listar pagamentos quando não existe nenhum pagamento associado à conta do proprietário.
+-   Verificar se os pagamentos estão corretamente categorizados (efetuados e a efetuar).
+
+### Testes de Aceitação para US1.08b Detalhes adicionais de um pagamento
+
+-   Selecionar um pagamento específico e verificar se os detalhes estão corretamente.
+-   Tentar selecionar um pagamento inexistente e verificar se o sistema lida corretamente com a situação.
+
 ### Narrativa do UC2.06
 
 | Fluxo Básico | Fluxo Alternativo |
