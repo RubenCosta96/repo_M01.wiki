@@ -1,4 +1,4 @@
-## Caso de Uso: Listar Pagamento (UC3.02)
+## Caso de Uso: Listar Pagamento (UC1.08)
 
 Para cada Caso de Uso (UC), é necessário desenvolver a narrativa, detalhá-la em "Histórias de Utilizador" menores e elaborar a lista de testes de aceitação.
 
@@ -88,7 +88,7 @@ A próxima figura apresenta a maquete para o caso de uso "Emitir fatura". O util
 
 ## Diagrama de Sequência
 
-### UC2.06
+### Emite Fatura - (UC2.06)
 
 ![Diagrama Seq UC2.06](https://github.com/RubenCosta96/repo_M01/assets/120483588/5ef2f8a9-0268-49c6-af05-c0a46a6e10eb)
 
