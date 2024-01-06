@@ -24,17 +24,6 @@ Cada Historia de utilizador forma um item de trabalho que tem um valor claro par
 **US1.1c**  Como um utilizador, quero pedir um serviço para um imóvel quando os dados da minha conta estão incompletos ou a descrição do pedido não esta preenchida.  
 **US1.1d**  Como um utilizador, quero pedir um serviço para um imóvel quando não existem prestadores de serviços disponíveis para concluir o servido no prazo introduzido.  
 
-### Planeamento da Sprint
-A tabela seguinte inclui todas as histórias do utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
-
-
-
-|   UC    |  História Utilizador     |   Fluxos  |  Estimativa  |  5th SB  |
-|----------|------|-------|------|------|
-| 1.1 Pedir Serviço |1.1a Pedido de serviço padrão | FB  | 4d | x |
-| 1.1 Pedir Serviço |1.1b Pedido de serviço com prestador preferencial | FB, A1| 2d | x |
-| 1.1 Pedir Serviço |1.1c Dados da conta ou descrição incompletos(a)| FB, A3, A4 | 12h |  |
-| 1.1 Pedir Serviço |1.1d Impossibilidade de concluir o serviço no prazo indicado |FB, A2 | 1d | x |
 
 ### Testes de Aceitação para US1.1a Pedido de serviço padrão
 
@@ -66,21 +55,6 @@ A tabela seguinte inclui todas as histórias do utilizador dos casos de uso que 
 -   Verificar se o pedido foi descartado corretamente.
 -   Verificar se o utilizador foi notificado com o motivo de o pedido ser descartado.
 
-## Mockups da interface
-
-As maquetes de interface ajudam a compreender melhor as funcionalidades a serem criadas.
-
-### Mockups para o UC1.01
-
-A próxima figura apresenta a maquete para o caso de uso "Pedir Serviço". O utilizador acederá ao sistema de pedidos de serviços através da web.
-
-![mockup1 08](https://github.com/RubenCosta96/repo_M01/assets/120483584/f8837103-5427-4d8f-a033-441bd9c96608)
-
-## Diagrama de estado para o pedido
-
-O pedido pode ter estados diferentes de acordo com o diagrama seguinte. Um pedido aberto pode ser cancelado de acordo com as US1.1c e US1.1d. O pedido apenas é valido apos a sua verificação, caso seja validado o mesmo passa a ser valido, caso contrario é cancelado.
-
-![diagramaEstado](https://github.com/RubenCosta96/repo_M01/assets/120483584/9bcaf19a-afa6-49a8-bfb1-b672ba80a87c)
 
 
 ## Use case: Pagamento Prestação (UC1.08)
@@ -102,14 +76,6 @@ Cada história de usuário forma um item de trabalho que tem valor claro para o 
 **US1.08b** Como utilizador, pretendo selecionar o método de pagamento para a prestação, de forma a utilizar a opção mais conveniente para mim, mesmo que este método não seja aceite.  
 **US1.08c** Como utilizador, pretendo efetuar o pagamento mesmo que não tenha saldo suficiente, de forma a evitar atrasos no serviço de manutenção.  
 
-### Planeamento do Sprint
-
-
-|UC | História Utilizador | Fluxos | Estimativa| 5th SB |
-|--- | --- | --- | --- | --- |
-|1.1 Pagamento de Prestação|1.1a Identificar necessidade de pagamento |FB |1d|x|
-|1.1 Pagamento de Prestação|1.1b Selecionar método de pagamento |FB, A2|1d| |
-|1.1 Pagamento de Prestação|1.1c Saldo insuficiente |FB, A3|2h|x|
 
 ### Testes de Aceitação para US1.08a Identificar necessidade de pagamento
 
@@ -130,7 +96,28 @@ Cada história de usuário forma um item de trabalho que tem valor claro para o 
 * Tentar efetuar um pagamento com um saldo ligeiramente insuficiente.
 * Efetuar um pagamento quando o saldo da conta é insuficiente, mas permitindo um pagamento extra.
 
+## Planeamento da Sprint
+A tabela seguinte inclui todas as histórias do utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
+
+
+|   UC    |  História Utilizador     |   Fluxos  |  Estimativa  |  5th SB  |
+|----------|------|-------|------|------|
+| 1.1 Pedir Serviço |1.1a Pedido de serviço padrão | FB  | 4d | x |
+| 1.1 Pedir Serviço |1.1b Pedido de serviço com prestador preferencial | FB, A1| 2d | x |
+| 1.1 Pedir Serviço |1.1c Dados da conta ou descrição incompletos(a)| FB, A3, A4 | 12h |  |
+| 1.1 Pedir Serviço |1.1d Impossibilidade de concluir o serviço no prazo indicado |FB, A2 | 1d | x |
+|1.8 Pagamento de Prestação|1.8a Identificar necessidade de pagamento |FB |1d|x|
+|1.8 Pagamento de Prestação|1.8b Selecionar método de pagamento |FB, A2|1d| |
+|1.8 Pagamento de Prestação|1.8c Saldo insuficiente |FB, A3|2h|x|
+
 ## Mockups da interface
+
+### Mockups para o UC1.01
+
+A próxima figura apresenta a maquete para o caso de uso "Pedir Serviço". O utilizador acederá ao sistema de pedidos de serviços através da web.
+
+![mockup1 08](https://github.com/RubenCosta96/repo_M01/assets/120483584/f8837103-5427-4d8f-a033-441bd9c96608)
+
 
 ### Mockup para o US1.08
 
@@ -138,66 +125,16 @@ A próxima figura apresenta o mockup para o caso de uso "Pagamento de prestaçã
 
 ![UC1 08](https://github.com/RubenCosta96/repo_M01/assets/120483588/8339c312-37f5-432d-8f42-e2ad7e73033d)
 
+## Diagramas de estado
 
+### Pedir Serviço (UC1.01)
 
-## Diagrama de Estado para o Pagamento de Prestação
+O pedido pode ter estados diferentes de acordo com o diagrama seguinte. Um pedido aberto pode ser cancelado de acordo com as US1.1c e US1.1d. O pedido apenas é valido apos a sua verificação, caso seja validado o mesmo passa a ser valido, caso contrario é cancelado.
+
+![diagramaEstado](https://github.com/RubenCosta96/repo_M01/assets/120483584/9bcaf19a-afa6-49a8-bfb1-b672ba80a87c)
+
+### Pagamento Prestação (UC1.08)
 
 Um pagamento de uma prestação pode apresentar diferentes estados tendo em conta o diagrama de estado apresentado na figura abaixo. O pagamento pode ser cancelado pelo proprietário como referido no UC1.05. Um pagamento tem a possibilidade de falhar no momento do pagamento, o qual irá atualizar o seu estado para "Falha no pagamento" e automaticamente passar ao estado "Por pagar" por consequência dessa falha, em caso do pagamento ser efetuado com o sucesso o mesmo será dado como concluído.
 
 ![DEstado_UC1 08](https://github.com/RubenCosta96/repo_M01/assets/120483588/7d910e58-6ed4-44d1-91fa-30e7d71fc506)
-
-
-### Narrativa do UC2.03 - Envia Proposta
-
-|   Fluxo Básico   | Fluxo Alternativo     |
-|----------|------|
-| 1. O prestador de serviços seleciona "Envia Proposta". | A1. Guarda a proposta como rascunho. |
-| 2. Preenche os detalhes da proposta, destacando o tipo de serviço. | A2. Edita uma proposta guardada. |
-| 3. Anexa documentos relevantes que suportam a proposta. | A3. Anexa documentos adicionais. |
-| 4. Revê e confirma o envio da proposta. | A4. Cancela o processo de envio. |
-
-## Histórias do Utilizador para UC2.03
-- **US2.3a** Como prestador de serviços, quero enviar uma proposta ao cliente para apresentar as minhas condições sobre o serviço.  
-- **US2.3b** Como prestador de serviços, quero ter a opção de guardar uma proposta como rascunho.  
-- **US2.3c** Como prestador de serviços, quero editar uma proposta guardada para efetuar atualizações ou correções.  
-- **US2.3d** Como prestador de serviços, quero anexar documentos relevantes à minha proposta para oferecer informações adicionais ao cliente.  
-- **US2.3e** Como prestador de serviços, quero ter a opção de cancelar o processo de envio da proposta se necessário.  
-
-## Planeamento da Sprint
-A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso que foram decompostos anteriormente. BF refere-se ao Fluxo Básico, e A# refere-se aos fluxos alternativos. O 3º Backlog da Sprint (SB) incluirá as UCs marcadas com "X".
-
-| UC   | História do Utilizador    | Fluxos  | Estimativa | 5th SB |
-|------|---------------------------|---------|------------|-------|
-| 2.03 | 2.3a Envia proposta        | BF      | 3d         | X     |
-| 2.03 | 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
-| 2.03 | 2.3c Edita rascunho        | A2      | 1d         |       |
-| 2.03 | 2.3d Anexa documentos      | BF, A3  | 2d         |       |
-| 2.03 | 2.3e Cancela envio         | A4      | 4h         |       |
-
-### Testes de Aceitação para US2.3a Envia proposta (Envia Proposta)
-- Preencher o formulário de proposta e submetê-lo.
-- Verificar que a proposta submetida está associada ao prestador de serviços correto.
-- Confirmar que os detalhes da proposta estão corretos.
-- Verificar se os documentos anexados foram carregados com sucesso.
-- Garantir que o processo de submissão atualiza a data e hora.
-
-### Testes de Aceitação para US2.3b Salva como rascunho (Envia Proposta)
-- Preencher o formulário de proposta e salvá-lo como rascunho.
-- Aceder ao rascunho salvo e confirmar que os dados estão retidos.
-- Editar o rascunho e verificar se as alterações são refletidas.
-- Guardar o rascunho novamente e garantir que a data e hora são atualizados.
-
-## Mockups da interface
-
-### Mockup para o US2.03
-
-A próxima figura apresenta o mockup para o caso de uso "Envio de proposta". O prestador de serviços terá acesso à sua lista de pedidos recebidos, no qual irá selecionar o pedido ao qual deseja enviar a proposta. Na página de envio da proposta o mesmo terá disponível os dados do cliente, os seus dados assim como o tipo de serviço a realizar relativo ao pedido. Nessa mesma página do lado direito o prestador irá preencher a tabela com os "Tipo de Serviço" necessários para a realização do pedido assim como a "Duração prevista", seguida do "Valor(c/IVA)" e finalmente algumas "Observações" necessárias quanto aos tipo de serviços realizados. Tem ainda a possibilidade de adicionar algum tipo de "Observações gerais" no final da tabela em caso de necessidade. Caso esteja como deseja pode então prosseguir para o "Enviar proposta".
-
-![UC2 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/f1d7b48e-5fd8-4b7f-8c4c-7bd0cac52eb8)
-
-
-## Diagrama de Estado para o Envio da Proposta
-
-Uma nova proposta pode apresentar diferentes estados tendo em conta o diagrama de estado apresentado na figura abaixo. Inicialmente é criada uma nova proposta cujo o seu estado é "Proposta em Preparação", a qual após enviada pelo prestador passa para o estado "Proposta Enviada". A mesma pode ser cancelada pelo prestador de serviços como referido no UC2.03 a qual irá então apresentar o estado "Proposta Cancelada". A proposta caso enviada e vista pelo cliente a mesma passa para "Proposta Por Analisar" até ao mesmo aceitar ou recusar, podendo entao está apresentar o estado "Proposta Aceite" ou "Proposta Não Aceite" dependendo da resposta do cliente, a qual irá ser dada como concluído o processo de envio da proposta.
-
-![DEstado_UC2 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/7ca4876c-3ce1-4886-96ca-4e497915df84)
