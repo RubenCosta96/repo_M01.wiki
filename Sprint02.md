@@ -12,7 +12,7 @@ Este diagrama de classes realizado em UML tem como objetivo apresentar as entida
 
 ## Diagrama
 
-![ModeloClasses](https://github.com/RubenCosta96/repo_M01/assets/120559063/5155a7e7-f26d-4454-a53e-596a41572804)
+![DigramaClasses](https://github.com/RubenCosta96/repo_M01/assets/120483584/90dc2f43-4fce-4cb7-84fc-a0b7dd6117be)
 
 ## Definições
 
