@@ -17,21 +17,19 @@ Os casos de uso "Listar Pagamentos" e "Pagamento prestação" deverão ser imple
 
 **UC1.01 – Pedir Serviço** – O proprietário pede um serviço.
 
-**UC1.02 – Alterar Pedido** – O proprietário pode alterar o pedido de um serviço.
+**UC1.02 – Alterar Pedido de serviço – O proprietário pode alterar o pedido de um serviço.  
 
-**UC1.03 – Aceitar Proposta** – O proprietário verifica a proposta recebida e aceita a mesma.
+**UC1.03 – Aceitar Proposta** – O proprietário verifica a proposta recebida e aceita ou recusa a mesma.  
 
-**UC1.04 – Recusar Proposta** – O proprietário verifica a proposta recebida e recusa a mesma.
+**UC1.04 – Cancelar Pedido** – O proprietário pode cancelar um pedido de serviço.  
 
-**UC1.05 – Cancelar Pedido** – O proprietário pode cancelar um pedido de serviço.
+**UC1.05 – Ver Lista de Pedidos – O proprietário pode listar todos os pedidos efetuados.  
 
-**UC1.06 – Ver Lista de Pedidos** – O proprietário pode listar todos os pedidos efetuados.
+**UC1.06 – Ver Estado do Serviço – O proprietário pode ver o estado do seu serviço.  
 
-**UC1.07 – Ver Estado do Serviço** – O proprietário pode ver o estado do seu serviço.
+**UC1.07 – Listar Pagamentos – O proprietário pode listar todos os pagamentos efetuados e a efetuar.  
 
-**UC1.08 – Listar Pagamentos** – O proprietário pode listar todos os pagamentos efetuados e a efetuar.
-
-**UC1.09 – Pagamento Prestação** – O proprietário faz o pagamento de uma prestação do serviço contratado.
+**UC1.08 – Pagamento Prestação – O proprietário faz o pagamento de uma prestação do serviço contratado.  
 
 ### Caso de uso Painel de Prestador de Serviços(UC2.#)
 
