@@ -32,6 +32,8 @@ Este diagrama de classes realizado em UML tem como objetivo apresentar as entida
 
 **Orçamento** - Estimativa de custos para um serviço desejado pelo proprietário, indicando os recursos necessários.
 
+**Serviço** - Qualquer serviço ou trabalho que o proprietário contrata para realizar em um imóvel a fim de melhorar, modificar ou renovar sua estrutura.
+
 **Pagamento** - Transação financeira feita pelo proprietário ao prestador de serviços, remunerando pelo trabalho realizado.
 
 ***
