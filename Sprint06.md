@@ -13,9 +13,9 @@ Durante o planeamento do sprint, os casos de uso de maior prioridade são detalh
 ### User stories para UC1.03
 Cada História de Utilizador forma um item de trabalho que tem um valor claro para o proprietário.
 
-**US1.03a**  Como proprietário, quero verificar a proposta recebida para decidir sobre sua aceitação.
-**US1.03b**  Como proprietário, quero recusar uma proposta que não atenda aos requisitos ou expectativas.
-**US1.03c**  Como proprietário, quero aceitar uma proposta que atenda aos requisitos e expectativas.
+**US1.03a**  Como proprietário, quero verificar a proposta recebida para decidir sobre sua aceitação.  
+**US1.03b**  Como proprietário, quero recusar uma proposta que não atenda aos requisitos ou expectativas.  
+**US1.03c**  Como proprietário, quero aceitar uma proposta que atenda aos requisitos e expectativas.  
 
 ### Planeamento da Sprint
 A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
@@ -62,11 +62,9 @@ A próxima figura apresenta a maquete para o caso de uso "Aceita Proposta". O ut
 
 ### User stories para UC2.03
 
-**US2.03a** Como prestador de serviços, desejo enviar uma proposta para o utilizador, a de modo a apresentar condições do serviço e preços.
-
-**US2.03b** Como prestador de serviços, desejo garantir que a proposta inclua detalhes específicos, como escopo do projeto e prazos de entrega.
-
-**US2.03c** Como prestador de serviços, desejo identificar qualquer informação ausente ou inconsistência na proposta antes de enviá-la ao proprietário.
+**US2.03a** Como prestador de serviços, desejo enviar uma proposta para o utilizador, a de modo a apresentar condições do serviço e preços.  
+**US2.03b** Como prestador de serviços, desejo garantir que a proposta inclua detalhes específicos, como escopo do projeto e prazos de entrega.  
+**US2.03c** Como prestador de serviços, desejo identificar qualquer informação ausente ou inconsistência na proposta antes de enviá-la ao proprietário.  
 
 ### Planeamento da Sprint
 
