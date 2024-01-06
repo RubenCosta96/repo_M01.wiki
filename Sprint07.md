@@ -85,3 +85,10 @@ As maquetes de interface ajudam a compreender melhor as funcionalidades a serem 
 A próxima figura apresenta a maquete para o caso de uso "Emitir fatura". O utilizador acederá ao sistema de pedidos de serviços através da web.
 
 ![MockUp UC2.06](https://github.com/RubenCosta96/repo_M01/assets/120483588/4b270363-5eff-47d7-b72f-be7bfbfae0da)
+
+## Diagrama de Sequência
+
+### UC2.06
+
+![Diagrama Seq UC2.06](https://github.com/RubenCosta96/repo_M01/assets/120483588/5ef2f8a9-0268-49c6-af05-c0a46a6e10eb)
+
