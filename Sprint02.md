@@ -18,19 +18,23 @@ Este diagrama de classes realizado em UML tem como objetivo apresentar as entida
 
 **Proprietário** - Cliente que é o proprietário do imóvel e está em busca dos serviços oferecidos pela empresa.
 
-**Serviço** - Necessidade específica que o proprietário procura satisfazer na empresa, seja relacionada à manutenção, reforma, ou qualquer outro serviço relacionado ao imóvel.
+**Propriedade** - Imóvel no qual o proprietário deseja realizar um serviço por meio da empresa.
 
-**Propriedade** -  Imóvel no qual o proprietário deseja realizar um serviço por meio da empresa.
-
-**Prestador de Serviço** - Profissional designado pela empresa para efetuar as tarefas e cumprir as demandas de serviço no imóvel do proprietário.
+**Pedido** - Necessidade específica que o proprietário procura satisfazer na empresa, seja relacionada à manutenção, reforma, ou qualquer outro serviço relacionado ao imóvel.
 
 **Tipo de Área** - Descrição que especifica a categoria ou a natureza da área na qual o serviço se encaixa.
 
+**Prestador de Serviço** - Profissional designado pela empresa para efetuar as tarefas e cumprir as demandas de serviço no imóvel do proprietário.
+
 **Recibo** - Comprovativo de um pagamento ou a realização de uma transação, contendo informações essenciais como datas, valores e detalhes da transação.
 
-**Fatura** - Documento detalhado emitido pelo prestador de serviços, que lista os itens, quantidades, preços e o valor total devido, geralmente usado para cobranças e fins contábeis.
+**Fatura** - Documento detalhado emitido pelo prestador de serviços, que lista os itens, quantidades, preços e o valor total devido, geralmente usado para cobranças e fins contáveis.
 
-**Serviço Contratado** - Qualquer serviço ou trabalho que o proprietário contrata para realizar em um imovel a fim de melhorar, modificar ou renovar sua estrutura.
+**Serviço Contratado** - Qualquer serviço ou trabalho que o proprietário contrata para realizar em um imóvel a fim de melhorar, modificar ou renovar sua estrutura.
+
+**Orçamento** - Estimativa de custos para um serviço desejado pelo proprietário, indicando os recursos necessários.
+
+**Pagamento** - Transação financeira feita pelo proprietário ao prestador de serviços, remunerando pelo trabalho realizado.
 
 ***
 
