@@ -53,7 +53,7 @@ O caso de uso "Receção de pagamento" deve ser implementado por um servidor de 
 
 O diagrama seguinte apresenta o caso de uso para a componente de “Painel de Administração”.
 
-![Admin](https://github.com/RubenCosta96/repo_M01/assets/120483584/3edc1a9d-acb5-4735-901e-a6efe01c84b7)
+![admin](https://github.com/RubenCosta96/repo_M01/assets/120483584/d69f786a-0230-49b5-993d-ce642709dfe0)
 
 De seguida, uma breve descrição dos casos de uso a serem implementados.
 
