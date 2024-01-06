@@ -11,7 +11,7 @@ Os diagramas de caso de uso têm como objetivo ilustrar as ações que são dese
 
 O diagrama seguinte apresenta o caso de uso para a componente de “Pedidos de Serviço”.
 
-![Usecase](https://github.com/RubenCosta96/repo_M01/assets/120483584/3036b3b8-30b9-46f9-b219-132155565a02)
+![PedidosServicos](https://github.com/RubenCosta96/repo_M01/assets/120483584/8646c367-0856-4db9-8b50-531c09812430)
 
 Os casos de uso "Listar Pagamentos" e "Pagamento prestação" deverão ser implementados por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
 
@@ -37,7 +37,7 @@ Os casos de uso "Listar Pagamentos" e "Pagamento prestação" deverão ser imple
 
 O diagrama seguinte apresenta o caso de uso para a componente de “Painel de Prestador de Serviços”.
 
-![PainelPrestador](https://github.com/RubenCosta96/repo_M01/assets/120483584/511e0e05-7b33-4754-837a-5efccdf31b4d)
+![PainelPrestadorServicos](https://github.com/RubenCosta96/repo_M01/assets/120483584/a1bbc947-8b7c-4aed-a54b-8d811b0ba43e)
 
 O caso de uso "Receção de pagamento" deve ser implementado por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
 
