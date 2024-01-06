@@ -13,7 +13,8 @@ Para cada Caso de Uso (UC), é necessário desenvolver a narrativa, detalhá-la 
 Cada História de Utilizador forma um item de trabalho que tem um valor claro para o administrador
 
 **US1.08a**  Como propriedade, pretendo listar todos os pagamentos associados à minha conta (efetuados e a efetuar).
-**US3.02b**  Como propriedade, quero aceder às contas dos utilizadores para resolver problemas de acesso.
+
+**US1.08b**  Como propriedade, quero aceder às contas dos utilizadores para resolver problemas de acesso.
 
 ### Planeamento da Sprint
 A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
