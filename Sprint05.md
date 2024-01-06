@@ -19,13 +19,10 @@ Para cada Caso de Uso (UC), é necessário desenvolver a narrativa, detalhá-la 
 Cada Historia de utilizador forma um item de trabalho que tem um valor claro para o cliente
 
 
-**US1.1a**  Como um utilizador, quero pedir um serviço para um determinado imóvel.
-
-**US1.1b**  Como um utilizador, quero pedir um serviço para um imóvel com um prestador de serviço preferencial.
-
-**US1.1c**  Como um utilizador, quero pedir um serviço para um imóvel quando os dados da minha conta estão incompletos ou a descrição do pedido não esta preenchida.
-
-**US1.1d**  Como um utilizador, quero pedir um serviço para um imóvel quando não existem prestadores de serviços disponíveis para concluir o servido no prazo introduzido.
+**US1.1a**  Como um utilizador, quero pedir um serviço para um determinado imóvel.  
+**US1.1b**  Como um utilizador, quero pedir um serviço para um imóvel com um prestador de serviço preferencial.  
+**US1.1c**  Como um utilizador, quero pedir um serviço para um imóvel quando os dados da minha conta estão incompletos ou a descrição do pedido não esta preenchida.  
+**US1.1d**  Como um utilizador, quero pedir um serviço para um imóvel quando não existem prestadores de serviços disponíveis para concluir o servido no prazo introduzido.  
 
 ### Planeamento da Sprint
 A tabela seguinte inclui todas as histórias do utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
