@@ -75,11 +75,11 @@ A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso qu
 | 1.03 Aceitar Proposta |1.03a Verificação da Proposta | FB  | 2d | x |
 | 1.03 Aceitar Proposta |1.03b Recusa da Proposta | A1  | 3d | x |
 | 1.03 Aceitar Proposta |1.03c Aceitação da Proposta | A2 | 3d |  |
-| 2.03 | 2.3a Envia proposta        | BF      | 3d         | X     |
-| 2.03 | 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
-| 2.03 | 2.3c Edita rascunho        | A2      | 1d         |       |
-| 2.03 | 2.3d Anexa documentos      | BF, A3  | 2d         |       |
-| 2.03 | 2.3e Cancela envio         | A4      | 4h         |       |
+| 2.03 Enviar Proposta| 2.3a Envia proposta        | BF      | 3d         | X     |
+| 2.03 Enviar Proposta| 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
+| 2.03 Enviar Proposta| 2.3c Edita rascunho        | A2      | 1d         |       |
+| 2.03 Enviar Proposta| 2.3d Anexa documentos      | BF, A3  | 2d         |       |
+| 2.03 Enviar Proposta| 2.3e Cancela envio         | A4      | 4h         |       |
 
 ## Mockups da interface
 
