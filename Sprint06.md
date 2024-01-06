@@ -17,10 +17,6 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 **US1.03b**  Como proprietário, quero recusar uma proposta que não atenda aos requisitos ou expectativas.  
 **US1.03c**  Como proprietário, quero aceitar uma proposta que atenda aos requisitos e expectativas.  
 
-### Planeamento da Sprint
-A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
-
-
 
 ### Testes de Aceitação para US1.03a Verificação da Proposta
 
@@ -32,8 +28,6 @@ A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que 
 
 -   Tentar recusar uma proposta e verificar se o sistema trata a recusa corretamente.
 -   Garantir que a recusa é registrada e comunicada de maneira clara.
-
-
 
 
 ### Narrativa do UC2.03 - Envia Proposta
