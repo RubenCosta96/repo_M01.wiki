@@ -20,8 +20,11 @@ Cada Historia de utilizador forma um item de trabalho que tem um valor claro par
 
 
 **US1.1a**  Como um utilizador, quero pedir um serviço para um determinado imóvel.
+
 **US1.1b**  Como um utilizador, quero pedir um serviço para um imóvel com um prestador de serviço preferencial.
+
 **US1.1c**  Como um utilizador, quero pedir um serviço para um imóvel quando os dados da minha conta estão incompletos ou a descrição do pedido não esta preenchida.
+
 **US1.1d**  Como um utilizador, quero pedir um serviço para um imóvel quando não existem prestadores de serviços disponíveis para concluir o servido no prazo introduzido.
 
 ### Planeamento da Sprint
