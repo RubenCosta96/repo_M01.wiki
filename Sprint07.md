@@ -82,6 +82,10 @@ A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que 
 
 As maquetes de interface ajudam a compreender melhor as funcionalidades a serem criadas.
 
+### Mockups para o UC1.08
+
+A próxima figura apresenta a maquete para o caso de uso "Listar Pagamento". O utilizador acederá ao sistema de pedidos de serviços através da web.
+
 ### Mockups para o UC2.06
 
 A próxima figura apresenta a maquete para o caso de uso "Emitir fatura". O utilizador acederá ao sistema de pedidos de serviços através da web.
