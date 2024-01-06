@@ -39,17 +39,15 @@ O diagrama seguinte apresenta o caso de uso para a componente de “Painel de Pr
 
 O caso de uso "Receção de pagamento" deve ser implementado por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
 
-**UC2.01 - Analise Pedido** - O prestador de serviços analisa o pedido do proprietário.
+**UC2.01 - Aceitar Pedido** - O prestador de serviços aceita ou recusa o pedido do proprietário.
 
-**UC2.02 - Recusa Pedido** - O prestador de serviços recusa o pedido do proprietário.
+**UC2.02 - Envia proposta** - O prestador de serviços aceita o pedido do proprietário e envia proposta.
 
-**UC2.03 - Envia proposta** - O prestador de serviços aceita o pedido do proprietário e envia proposta.
+**UC2.03 - Carregar fatura** - O prestador de serviços carrega a fatura relativa ao serviço realizado.
 
-**UC2.04 - Carregar fatura** - O prestador de serviços carrega a fatura relativa ao serviço realizado.
+**UC2.04 – Lista Serviços** - O prestador de serviços lista todos os serviços.
 
-**UC2.05 – Lista Serviços** - O prestador de serviços lista todos os serviços.
-
-**UC2.06 - Carregar recibo** - O prestador de serviços carrega o recibo relativo ao pagamento efetuado pelo proprietário.
+**UC2.05 - Carregar recibo** - O prestador de serviços carrega o recibo relativo ao pagamento efetuado pelo proprietário.
 
 ### Caso de uso Painel de administrador(UC3.#)
 
@@ -61,11 +59,7 @@ De seguida, uma breve descrição dos casos de uso a serem implementados.
 
 **UC3.01 – Resolução de conflitos** – O Administrador resolve qualquer falha dentro do software.
 
-**UC3.02 – Gestão de contas** – O Administrador gere as contas resolvendo qualquer tipo de problema por parte dos utilizadores do software, tais como acessos, alteração de dados, etc.
-
-**UC3.03 – Manutenção do software** – O Administrador faz a manutenção regular do software, mantendo a sua fiabilidade, rapidez e segurança.
-
-**UC3.04 – Listar utilizadores** – O Administrador pode listar os utilizadores.
+**UC3.02 – Listar utilizadores** – O Administrador pode listar os utilizadores.
 
 
 # Requisitos técnicos
