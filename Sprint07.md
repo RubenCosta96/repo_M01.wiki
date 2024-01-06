@@ -100,3 +100,6 @@ A próxima figura apresenta a maquete para o caso de uso "Emitir fatura". O util
 
 ![Diagrama Seq UC2.06](https://github.com/RubenCosta96/repo_M01/assets/120483588/5ef2f8a9-0268-49c6-af05-c0a46a6e10eb)
 
+## Diagrama de classes
+
+![Diagrama Classes S07](https://github.com/RubenCosta96/repo_M01/assets/120483588/2ccfb678-5c2a-426f-91bc-4678be9ece22)
