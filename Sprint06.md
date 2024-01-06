@@ -29,7 +29,7 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 -   Tentar recusar uma proposta e verificar se o sistema trata a recusa corretamente.
 -   Garantir que a recusa é registrada e comunicada de maneira clara.
 
-## Use Case: Aceita Proposta (UC2.03)
+## Use Case: Envia Proposta (UC2.03)
 
 ### Narrativa do UC2.03 - Envia Proposta
 
