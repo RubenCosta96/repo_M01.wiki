@@ -57,9 +57,17 @@ O diagrama seguinte apresenta o caso de uso para a componente de “Painel de Ad
 
 De seguida, uma breve descrição dos casos de uso a serem implementados.
 
-**UC3.01 – Resolução de conflitos** – O Administrador resolve qualquer falha dentro do software.
+**UC3.01 - Atualizar software** - O Administrador atualiza o software.
 
-**UC3.02 – Listar utilizadores** – O Administrador pode listar os utilizadores.
+**UC3.02 - Verificar estatísticas** - O Administrador verifica as estatísticas do sistema, serviços mais pedidos, em que altura do ano foram feitos mais pedidos, etc.
+
+**UC3.03 – Listar utilizadores** – O Administrador pode listar os utilizadores.
+
+**UC3.04 - Restaurar senhas** - O Administrador pode restaurar senhas.
+
+**UC3.05 - Desativar contas** - O Administrador pode desativar contas.
+
+
 
 
 # Requisitos técnicos
