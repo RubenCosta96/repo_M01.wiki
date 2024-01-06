@@ -49,16 +49,6 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 **US2.06b** Como prestador de serviços, quero rever e validar a fatura antes de enviá-la ao cliente.  
 **US2.06c** Como prestador de serviços, quero emitir a fatura para o cliente assim que for validada.  
 
-### Planeamento da Sprint
-A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
-
-| UC    | História de Utilizador | Fluxos | Estimativa | 5th SB |
-|-------|------------------------|--------|------------|--------|
-| 1.08 Listar Pagamento |1.08a Autenticação do Administrador | FB  | 3d | x |
-| 1.08 Listar Pagamento |1.08b Acesso às Contas de Utilizadores | FB  | 2d | x |
-| 2.06 Emite Fatura |2.06a Geração da Fatura | FB | 3d | x |
-| 2.06 Emite Fatura |2.06b Revisão e Validação da Fatura | A1, A2 | 4d | x |
-| 2.06 Emite Fatura |2.06c Emissão da Fatura | A3 | 2d |  |
 
 ### Testes de Aceitação para US2.06a Geração da Fatura
 
@@ -77,6 +67,16 @@ A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que 
 - Emitir uma fatura e verificar se o sistema realiza todas as ações necessárias.
 - Testar diferentes cenários de emissão para garantir consistência.
 
+## Planeamento da Sprint
+A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
+
+| UC    | História de Utilizador | Fluxos | Estimativa | 5th SB |
+|-------|------------------------|--------|------------|--------|
+| 1.08 Listar Pagamento |1.08a Autenticação do Administrador | FB  | 3d | x |
+| 1.08 Listar Pagamento |1.08b Acesso às Contas de Utilizadores | FB  | 2d | x |
+| 2.06 Emite Fatura |2.06a Geração da Fatura | FB | 3d | x |
+| 2.06 Emite Fatura |2.06b Revisão e Validação da Fatura | A1, A2 | 4d | x |
+| 2.06 Emite Fatura |2.06c Emissão da Fatura | A3 | 2d |  |
 
 ## Mockups da interface
 
