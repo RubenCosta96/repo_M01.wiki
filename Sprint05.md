@@ -1,7 +1,7 @@
 #   Planeamento e desenvolvimento de sprint
 Durante o planeamento do sprint, os casos de uso de maior prioridade são detalhados através do desenvolvimento de narrativas. Para preparar o próximo sprint, as UC são divididas em histórias de utilizadores. Para cada caso de uso, o conjunto de histórias de utilizador deve completar o comportamento completo do caso de uso. Este documento também apresenta os artefatos de design de projeto desenvolvidos para apoiar o desenvolvimento de software. Considerando a UC de alta prioridade na tabela de priorização, foi selecionada a UC do ticket de compra (UC1.01).
 
-## Use case: Pedir Serviço (UC1.01)
+## Pedir Serviço (UC1.01)
 Para cada Caso de Uso (UC), é necessário desenvolver a narrativa, detalhá-la em histórias de Utilizador menores e elaborar a lista de testes de aceitação.
 
 ### Narrativa do UC1.01
@@ -57,7 +57,7 @@ Cada Historia de utilizador forma um item de trabalho que tem um valor claro par
 
 
 
-## Use case: Pagamento Prestação (UC1.08)
+## Pagamento Prestação (UC1.08)
 
 ### Narrativa do UC1.08
 
