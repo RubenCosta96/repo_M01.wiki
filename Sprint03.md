@@ -35,7 +35,7 @@ Os casos de uso "Listar Pagamentos" e "Pagamento prestação" deverão ser imple
 
 O diagrama seguinte apresenta o caso de uso para a componente de “Painel de Prestador de Serviços”.
 
-![PainelPrestadorServicos](https://github.com/RubenCosta96/repo_M01/assets/120483584/a1bbc947-8b7c-4aed-a54b-8d811b0ba43e)
+![PainelPrestador](https://github.com/RubenCosta96/repo_M01/assets/120483584/3e8e52b9-f765-487a-9ab1-e152a08ced50)
 
 O caso de uso "Receção de pagamento" deve ser implementado por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
 
