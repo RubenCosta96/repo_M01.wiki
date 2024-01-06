@@ -21,11 +21,6 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 ### Planeamento da Sprint
 A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
 
-|   UC    |  História de Utilizador     |   Fluxos  |  Estimativa  |  5th SB  |
-|----------|------|-------|------|------|
-| 1.08 Listar Pagamento |1.08a Autenticação do Administrador | FB  | 3d | x |
-| 1.08 Listar Pagamento |1.08b Acesso às Contas de Utilizadores | FB  | 2d | x |
-
 ### Testes de Aceitação para US1.08a Visualizar todos os pagamentos
 
 -   Verificar se a lista de pagamentos está atualizada e correta.
@@ -59,6 +54,8 @@ A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que 
 
 | UC    | História de Utilizador | Fluxos | Estimativa | 5th SB |
 |-------|------------------------|--------|------------|--------|
+| 1.08 Listar Pagamento |1.08a Autenticação do Administrador | FB  | 3d | x |
+| 1.08 Listar Pagamento |1.08b Acesso às Contas de Utilizadores | FB  | 2d | x |
 | 2.06 Emite Fatura |2.06a Geração da Fatura | FB | 3d | x |
 | 2.06 Emite Fatura |2.06b Revisão e Validação da Fatura | A1, A2 | 4d | x |
 | 2.06 Emite Fatura |2.06c Emissão da Fatura | A3 | 2d |  |
