@@ -37,9 +37,50 @@ A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que 
 -   Tentar recusar uma proposta e verificar se o sistema trata a recusa corretamente.
 -   Garantir que a recusa é registrada e comunicada de maneira clara.
 
-## Mockups da interface
 
-As maquetes de interface ajudam a compreender melhor as funcionalidades a serem criadas.
+
+
+### Narrativa do UC2.03 - Envia Proposta
+
+|   Fluxo Básico   | Fluxo Alternativo     |
+|----------|------|
+| 1. O prestador de serviços seleciona "Envia Proposta". | A1. Guarda a proposta como rascunho. |
+| 2. Preenche os detalhes da proposta, destacando o tipo de serviço. | A2. Edita uma proposta guardada. |
+| 3. Anexa documentos relevantes que suportam a proposta. | A3. Anexa documentos adicionais. |
+| 4. Revê e confirma o envio da proposta. | A4. Cancela o processo de envio. |
+
+## Histórias do Utilizador para UC2.03
+- **US2.3a** Como prestador de serviços, quero enviar uma proposta ao cliente para apresentar as minhas condições sobre o serviço.  
+- **US2.3b** Como prestador de serviços, quero ter a opção de guardar uma proposta como rascunho.  
+- **US2.3c** Como prestador de serviços, quero editar uma proposta guardada para efetuar atualizações ou correções.  
+- **US2.3d** Como prestador de serviços, quero anexar documentos relevantes à minha proposta para oferecer informações adicionais ao cliente.  
+- **US2.3e** Como prestador de serviços, quero ter a opção de cancelar o processo de envio da proposta se necessário.  
+
+## Planeamento da Sprint
+A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso que foram decompostos anteriormente. BF refere-se ao Fluxo Básico, e A# refere-se aos fluxos alternativos. O 3º Backlog da Sprint (SB) incluirá as UCs marcadas com "X".
+
+| UC   | História do Utilizador    | Fluxos  | Estimativa | 5th SB |
+|------|---------------------------|---------|------------|-------|
+| 2.03 | 2.3a Envia proposta        | BF      | 3d         | X     |
+| 2.03 | 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
+| 2.03 | 2.3c Edita rascunho        | A2      | 1d         |       |
+| 2.03 | 2.3d Anexa documentos      | BF, A3  | 2d         |       |
+| 2.03 | 2.3e Cancela envio         | A4      | 4h         |       |
+
+### Testes de Aceitação para US2.3a Envia proposta (Envia Proposta)
+- Preencher o formulário de proposta e submetê-lo.
+- Verificar que a proposta submetida está associada ao prestador de serviços correto.
+- Confirmar que os detalhes da proposta estão corretos.
+- Verificar se os documentos anexados foram carregados com sucesso.
+- Garantir que o processo de submissão atualiza a data e hora.
+
+### Testes de Aceitação para US2.3b Salva como rascunho (Envia Proposta)
+- Preencher o formulário de proposta e salvá-lo como rascunho.
+- Aceder ao rascunho salvo e confirmar que os dados estão retidos.
+- Editar o rascunho e verificar se as alterações são refletidas.
+- Guardar o rascunho novamente e garantir que a data e hora são atualizados.
+
+## Mockups da interface
 
 ### Mockups para o UC1.03
 
@@ -47,51 +88,15 @@ A próxima figura apresenta a maquete para o caso de uso "Aceita Proposta". O ut
 
 ![image](https://github.com/RubenCosta96/repo_M01/assets/120483588/6d6d197a-bb64-44be-961c-cd271e5a252a)
 
-## Diagrama de sequência para a Aceitação de proposta
+### Mockup para o US2.03
+
+A próxima figura apresenta o mockup para o caso de uso "Envio de proposta". O prestador de serviços terá acesso à sua lista de pedidos recebidos, no qual irá selecionar o pedido ao qual deseja enviar a proposta. Na página de envio da proposta o mesmo terá disponível os dados do cliente, os seus dados assim como o tipo de serviço a realizar relativo ao pedido. Nessa mesma página do lado direito o prestador irá preencher a tabela com os "Tipo de Serviço" necessários para a realização do pedido assim como a "Duração prevista", seguida do "Valor(c/IVA)" e finalmente algumas "Observações" necessárias quanto aos tipo de serviços realizados. Tem ainda a possibilidade de adicionar algum tipo de "Observações gerais" no final da tabela em caso de necessidade. Caso esteja como deseja pode então prosseguir para o "Enviar proposta".
+
+![UC2 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/f1d7b48e-5fd8-4b7f-8c4c-7bd0cac52eb8)
+
+
+## Diagrama de sequência
+
+### Envia Proposta - (UC1.03)
 
 ![UC1 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/7feb95b8-45e0-4a88-8d80-3ce774f77f8f)
-
-## Use Case: Envio de Proposta (UC2.03)
-
-### Narrativa do UC2.03
-
-| Fluxo Básico     | Fluxos Alternativos             |
-|-------------------|---------------------------------|
-| 1. Enviar proposta | A1. Proposta inválida          |
-
-
-### User stories para UC2.03
-
-**US2.03a** Como prestador de serviços, desejo enviar uma proposta para o utilizador, a de modo a apresentar condições do serviço e preços.  
-**US2.03b** Como prestador de serviços, desejo garantir que a proposta inclua detalhes específicos, como escopo do projeto e prazos de entrega.  
-**US2.03c** Como prestador de serviços, desejo identificar qualquer informação ausente ou inconsistência na proposta antes de enviá-la ao proprietário.  
-
-### Planeamento da Sprint
-
-A tabela abaixo apresenta todas as propostas de desenvolvimento para os casos de uso que foram previamente analisados. O BF representa o Fluxo Básico e A# representa os fluxos alternativos. O 3º Sprint Backlog (SB) incluirá os UCs marcados com "X".
-
-| UC                | Proposta de Desenvolvimento        | Fluxos                           | Estimativa | 5º SB |
-|-------------------|-----------------------------------|----------------------------------|------------|-------|
-| 2.03 Envio de Proposta | US2.03a Enviar Proposta | BF                               | 6h         | X     |
-| 2.03 Envio de Proposta | US2.03b Detalhes Específicos na Proposta | BF                    | 2d         | X      |
-| 2.03 Envio de Proposta | US2.03c Verificação de Informações | BF                        | 1d   
-
-### Testes de Aceitação para US2.03a
-
--   Validar o envio da proposta com diferentes configurações.
--   Confirmar a inclusão correta dos serviços e preços na proposta.
-
-### Testes de Aceitação para US2.03b
-
--   Garantir que os detalhes específicos, como escopo e prazos, estão presentes.
--   Verificar a consistência das informações na proposta.
-
-## Mockups da interface
-
-As maquetes de interface ajudam a compreender melhor as funcionalidades a serem criadas.
-
-### Mockups para o UC2.03
-
-A próxima figura apresenta a maquete para o caso de uso "Enviar Proposta". O utilizador acederá ao sistema de pedidos de serviços através da web.
-
-![image](https://github.com/RubenCosta96/repo_M01/assets/120483588/7b57e2fc-f1fc-4307-9da7-092b4fa586ea)
