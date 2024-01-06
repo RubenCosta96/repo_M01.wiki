@@ -86,6 +86,8 @@ As maquetes de interface ajudam a compreender melhor as funcionalidades a serem 
 
 A próxima figura apresenta a maquete para o caso de uso "Listar Pagamento". O utilizador acederá ao sistema de pedidos de serviços através da web.
 
+![Mockup](https://github.com/RubenCosta96/repo_M01/assets/120483584/31dbd70e-14c4-4640-985a-644a94e019ab)
+
 ### Mockups para o UC2.06
 
 A próxima figura apresenta a maquete para o caso de uso "Emitir fatura". O utilizador acederá ao sistema de pedidos de serviços através da web.
