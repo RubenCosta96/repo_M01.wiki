@@ -25,12 +25,15 @@ A priorização de CdU consiste na atribuição de um nível de prioridade a cad
 | UC2.02   | Envia proposta |     Must        |
 | UC2.03   | Carregar Fatura | Must  |
 | UC2.05   | Carregar recibo |      Must       |
-| UC3.02   | Gestão de contas |      Must       |
+| UC3.01   | Atualizar software |      Must       |
+| UC3.04   | Restaurar senhas |      Must       |
 | UC1.05   | Listar Pedidos | Should  |
 | UC1.02   | Alterar Pedido|     Should        |
 | UC1.06   | Ver Lista de Pedidos |       Should      |
-| UC3.04   | Listar utilizadores|      Should       |
+| UC3.03   | Listar utilizadores|      Should       |
 | UC1.06   | Ver Estado do Serviço|      Could       |
+| UC3.02   | Verificar estatísticas |      Could       |
+| UC3.05   | Desativar contas |  Would   |
 
 
 
