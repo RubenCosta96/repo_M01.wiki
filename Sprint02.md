@@ -30,8 +30,6 @@ Este diagrama de classes realizado em UML tem como objetivo apresentar as entida
 
 **Fatura** - Documento detalhado emitido pelo prestador de serviços, que lista os itens, quantidades, preços e o valor total devido, geralmente usado para cobranças e fins contáveis.
 
-**Serviço Contratado** - Qualquer serviço ou trabalho que o proprietário contrata para realizar em um imóvel a fim de melhorar, modificar ou renovar sua estrutura.
-
 **Orçamento** - Estimativa de custos para um serviço desejado pelo proprietário, indicando os recursos necessários.
 
 **Pagamento** - Transação financeira feita pelo proprietário ao prestador de serviços, remunerando pelo trabalho realizado.
