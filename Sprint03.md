@@ -11,7 +11,7 @@ Os diagramas de caso de uso têm como objetivo ilustrar as ações que são dese
 
 O diagrama seguinte apresenta o caso de uso para a componente de “Pedidos de Serviço”.
 
-![PedidosServicos](https://github.com/RubenCosta96/repo_M01/assets/120483584/8646c367-0856-4db9-8b50-531c09812430)
+![PedidosServicos](https://github.com/RubenCosta96/repo_M01/assets/120483584/9aa955bd-9019-420c-af24-2c3e39c8643a)
 
 Os casos de uso "Listar Pagamentos" e "Pagamento prestação" deverão ser implementados por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
 
