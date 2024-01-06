@@ -45,8 +45,6 @@ O caso de uso "Receção de pagamento" deve ser implementado por um servidor de 
 
 **UC2.03 - Envia proposta** - O prestador de serviços aceita o pedido do proprietário e envia proposta.
 
-**UC2.04 - Envia contraproposta** - O prestador de serviços reformula a sua proposta e envia como contraproposta.
-
 **UC2.05 - Presta serviço** - O prestador de serviços efetua a prestação do serviço.
 
 **UC2.06 - Emite fatura** - O prestador de serviços emite a fatura relativa ao serviço realizado.
