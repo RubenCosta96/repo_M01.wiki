@@ -45,11 +45,11 @@ O caso de uso "Receção de pagamento" deve ser implementado por um servidor de 
 
 **UC2.03 - Envia proposta** - O prestador de serviços aceita o pedido do proprietário e envia proposta.
 
-**UC2.05 - Presta serviço** - O prestador de serviços efetua a prestação do serviço.
+**UC2.04 - Carregar fatura** - O prestador de serviços carrega a fatura relativa ao serviço realizado.
 
-**UC2.06 - Emite fatura** - O prestador de serviços emite a fatura relativa ao serviço realizado.
+**UC2.05 – Lista Serviços** - O prestador de serviços lista todos os serviços.
 
-**UC2.07 - Emite recibo** - O prestador de serviços emite o recibo relativo ao pagamento efetuado pelo proprietário.
+**UC2.06 - Carregar recibo** - O prestador de serviços carrega o recibo relativo ao pagamento efetuado pelo proprietário.
 
 ### Caso de uso Painel de administrador(UC3.#)
 
