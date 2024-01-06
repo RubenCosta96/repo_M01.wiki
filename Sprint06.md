@@ -95,4 +95,4 @@ A próxima figura apresenta o mockup para o caso de uso "Envio de proposta". O p
 
 ### Envia Proposta - (UC1.03)
 
-![UC1 03](https://github.com/RubenCosta96/repo_M01/assets/120483588/7feb95b8-45e0-4a88-8d80-3ce774f77f8f)
+![UC1.03 DS](https://github.com/RubenCosta96/repo_M01/assets/120483588/e5c43c35-769c-49f1-a921-ff4a42b6bd85)
