@@ -1,4 +1,6 @@
-## Caso de Uso: Listar Pagamento (UC1.08)
+##Planeamento e desenvolvimento de sprint
+
+### Listar Pagamento (UC1.08)
 
 Para cada Caso de Uso (UC), é necessário desenvolver a narrativa, detalhá-la em "Histórias de Utilizador" menores e elaborar a lista de testes de aceitação.
 
