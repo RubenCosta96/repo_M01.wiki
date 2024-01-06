@@ -1,8 +1,9 @@
-## Planeamento e desenvolvimento de sprint
+# Planeamento e desenvolvimento de sprint
 
-### Listar Pagamento (UC1.08)
+Durante o planeamento do sprint, os casos de uso de maior prioridade são detalhados através do desenvolvimento de narrativas. Para preparar o próximo sprint, as UC são divididas em histórias de utilizadores. Para cada caso de uso, o conjunto de histórias de utilizador deve completar o comportamento completo do caso de uso. Este documento também apresenta os artefactos de design de projeto desenvolvidos para apoiar o desenvolvimento de software. Considerando a UC de alta prioridade na tabela de priorização, foi selecionada a UC do listar pagamento (UC1.08) e emite fatura (UC2.06).
 
-Para cada Caso de Uso (UC), é necessário desenvolver a narrativa, detalhá-la em "Histórias de Utilizador" menores e elaborar a lista de testes de aceitação.
+## Listar Pagamento (UC1.08)
+
 
 ### Narrativa do UC1.08
 
@@ -35,6 +36,8 @@ A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que 
 
 -   Selecionar um pagamento específico e verificar se os detalhes estão corretamente.
 -   Tentar selecionar um pagamento inexistente e verificar se o sistema lida corretamente com a situação.
+
+## Emite Fatura (UC2.06)
 
 ### Narrativa do UC2.06
 
