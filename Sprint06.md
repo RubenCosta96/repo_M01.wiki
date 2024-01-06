@@ -39,7 +39,7 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 | 3. Anexa documentos relevantes que suportam a proposta. | A3. Anexa documentos adicionais. |
 | 4. Revê e confirma o envio da proposta. | A4. Cancela o processo de envio. |
 
-## Histórias do Utilizador para UC2.03
+### User stories para UC2.03
 - **US2.3a** Como prestador de serviços, quero enviar uma proposta ao cliente para apresentar as minhas condições sobre o serviço.  
 - **US2.3b** Como prestador de serviços, quero ter a opção de guardar uma proposta como rascunho.  
 - **US2.3c** Como prestador de serviços, quero editar uma proposta guardada para efetuar atualizações ou correções.  
