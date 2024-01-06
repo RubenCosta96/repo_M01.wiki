@@ -20,11 +20,7 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 ### Planeamento da Sprint
 A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que foram anteriormente decompostos. FB representa o Fluxo Básico e A# representa os fluxos alternativos. O Backlog da 3ª Sprint (SB) incluirá os UCS marcados com um "X".
 
-|   UC    |  História de Utilizador     |   Fluxos  |  Estimativa  |  5th SB  |
-|----------|------|-------|------|------|
-| 1.03 Aceitar Proposta |1.03a Verificação da Proposta | FB  | 2d | x |
-| 1.03 Aceitar Proposta |1.03b Recusa da Proposta | A1  | 3d | x |
-| 1.03 Aceitar Proposta |1.03c Aceitação da Proposta | A2 | 3d |  |
+
 
 ### Testes de Aceitação para US1.03a Verificação da Proposta
 
@@ -56,16 +52,7 @@ A tabela seguinte inclui todas as histórias de utilizador dos casos de uso que 
 - **US2.3d** Como prestador de serviços, quero anexar documentos relevantes à minha proposta para oferecer informações adicionais ao cliente.  
 - **US2.3e** Como prestador de serviços, quero ter a opção de cancelar o processo de envio da proposta se necessário.  
 
-## Planeamento da Sprint
-A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso que foram decompostos anteriormente. BF refere-se ao Fluxo Básico, e A# refere-se aos fluxos alternativos. O 3º Backlog da Sprint (SB) incluirá as UCs marcadas com "X".
 
-| UC   | História do Utilizador    | Fluxos  | Estimativa | 5th SB |
-|------|---------------------------|---------|------------|-------|
-| 2.03 | 2.3a Envia proposta        | BF      | 3d         | X     |
-| 2.03 | 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
-| 2.03 | 2.3c Edita rascunho        | A2      | 1d         |       |
-| 2.03 | 2.3d Anexa documentos      | BF, A3  | 2d         |       |
-| 2.03 | 2.3e Cancela envio         | A4      | 4h         |       |
 
 ### Testes de Aceitação para US2.3a Envia proposta (Envia Proposta)
 - Preencher o formulário de proposta e submetê-lo.
@@ -79,6 +66,20 @@ A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso qu
 - Aceder ao rascunho salvo e confirmar que os dados estão retidos.
 - Editar o rascunho e verificar se as alterações são refletidas.
 - Guardar o rascunho novamente e garantir que a data e hora são atualizados.
+
+## Planeamento da Sprint
+A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso que foram decompostos anteriormente. BF refere-se ao Fluxo Básico, e A# refere-se aos fluxos alternativos. O 3º Backlog da Sprint (SB) incluirá as UCs marcadas com "X".
+
+| UC   | História do Utilizador    | Fluxos  | Estimativa | 5th SB |
+|------|---------------------------|---------|------------|-------|
+| 1.03 Aceitar Proposta |1.03a Verificação da Proposta | FB  | 2d | x |
+| 1.03 Aceitar Proposta |1.03b Recusa da Proposta | A1  | 3d | x |
+| 1.03 Aceitar Proposta |1.03c Aceitação da Proposta | A2 | 3d |  |
+| 2.03 | 2.3a Envia proposta        | BF      | 3d         | X     |
+| 2.03 | 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
+| 2.03 | 2.3c Edita rascunho        | A2      | 1d         |       |
+| 2.03 | 2.3d Anexa documentos      | BF, A3  | 2d         |       |
+| 2.03 | 2.3e Cancela envio         | A4      | 4h         |       |
 
 ## Mockups da interface
 
