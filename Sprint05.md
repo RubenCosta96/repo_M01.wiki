@@ -101,11 +101,9 @@ O pedido pode ter estados diferentes de acordo com o diagrama seguinte. Um pedid
 ### User stories para UC1.08
 Cada história de usuário forma um item de trabalho que tem valor claro para o cliente.
 
-**US1.08a** Como utilizador, pretendo efetuar o pagamento de uma prestação para manutenção residencial, de forma a garantir a continuidade do serviço.
-
-**US1.08b** Como utilizador, pretendo selecionar o método de pagamento para a prestação, de forma a utilizar a opção mais conveniente para mim, mesmo que este método não seja aceite.
-
-**US1.08c** Como utilizador, pretendo efetuar o pagamento mesmo que não tenha saldo suficiente, de forma a evitar atrasos no serviço de manutenção.
+**US1.08a** Como utilizador, pretendo efetuar o pagamento de uma prestação para manutenção residencial, de forma a garantir a continuidade do serviço.  
+**US1.08b** Como utilizador, pretendo selecionar o método de pagamento para a prestação, de forma a utilizar a opção mais conveniente para mim, mesmo que este método não seja aceite.  
+**US1.08c** Como utilizador, pretendo efetuar o pagamento mesmo que não tenha saldo suficiente, de forma a evitar atrasos no serviço de manutenção.  
 
 ### Planeamento do Sprint
 
@@ -162,11 +160,11 @@ Um pagamento de uma prestação pode apresentar diferentes estados tendo em cont
 | 4. Revê e confirma o envio da proposta. | A4. Cancela o processo de envio. |
 
 ## Histórias do Utilizador para UC2.03
-- **US2.3a** Como prestador de serviços, quero enviar uma proposta ao cliente para apresentar as minhas condições sobre o serviço.
-- **US2.3b** Como prestador de serviços, quero ter a opção de guardar uma proposta como rascunho.
-- **US2.3c** Como prestador de serviços, quero editar uma proposta guarada para efetuar atualizações ou correções.
-- **US2.3d** Como prestador de serviços, quero anexar documentos relevantes à minha proposta para oferecer informações adicionais ao cliente.
-- **US2.3e** Como prestador de serviços, quero ter a opção de cancelar o processo de envio da proposta se necessário.
+- **US2.3a** Como prestador de serviços, quero enviar uma proposta ao cliente para apresentar as minhas condições sobre o serviço.  
+- **US2.3b** Como prestador de serviços, quero ter a opção de guardar uma proposta como rascunho.  
+- **US2.3c** Como prestador de serviços, quero editar uma proposta guardada para efetuar atualizações ou correções.  
+- **US2.3d** Como prestador de serviços, quero anexar documentos relevantes à minha proposta para oferecer informações adicionais ao cliente.  
+- **US2.3e** Como prestador de serviços, quero ter a opção de cancelar o processo de envio da proposta se necessário.  
 
 ## Planeamento da Sprint
 A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso que foram decompostos anteriormente. BF refere-se ao Fluxo Básico, e A# refere-se aos fluxos alternativos. O 3º Backlog da Sprint (SB) incluirá as UCs marcadas com "X".
