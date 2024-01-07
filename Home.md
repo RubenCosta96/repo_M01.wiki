@@ -12,17 +12,17 @@ Este projeto irá consistir em 7 sprints:
 
 * Sprint01 - **[Visão do Produto](Sprint01)**
 
-* Sprint02 - **[Definição do negócio](Sprint02.md)**
+* Sprint02 - **[Definição do negócio](Sprint02)**
 
-* Sprint03 - **[Definição dos requisitos](Sprint03.md)**
+* Sprint03 - **[Definição dos requisitos](Sprint03)**
 
-* Sprint04 - **[Planeamento inicial do projeto](Sprint04.md)**
+* Sprint04 - **[Planeamento inicial do projeto](Sprint04)**
 
-* Sprint05 - **[Dev sprint](Sprint05.md)**
+* Sprint05 - **[Dev sprint](Sprint05)**
 
-* Sprint06 - **[Dev sprint](Sprint06.md)**
+* Sprint06 - **[Dev sprint](Sprint06)**
 
-* Sprint07 - **[Dev sprint](Sprint07.md)**
+* Sprint07 - **[Dev sprint](Sprint07)**
 
 ## Nota:
 Os diagramas UML foram criados com recurso ao [Visual Paradigm](https://www.visual-paradigm.com/).
