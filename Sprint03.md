@@ -35,17 +35,17 @@ Os casos de uso "Listar Pagamentos" e "Pagamento prestação" deverão ser imple
 
 O diagrama seguinte apresenta o caso de uso para a componente de “Painel de Prestador de Serviços”.
 
-![PainelPrestador](https://github.com/RubenCosta96/repo_M01/assets/120483584/3e8e52b9-f765-487a-9ab1-e152a08ced50)
+![PainelPrestador](https://github.com/RubenCosta96/repo_M01/assets/120483584/434760f1-19c1-41fb-b4e8-ed5cee7d559f)
 
-O caso de uso "Receção de pagamento" deve ser implementado por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
+O caso de uso "Receber pagamento" deve ser implementado por um servidor de pagamentos externo. De seguida, uma breve descrição dos casos de uso a serem implementados.
 
 **UC2.01 - Aceitar Pedido** - O prestador de serviços aceita ou recusa o pedido do proprietário.
 
-**UC2.02 - Envia proposta** - O prestador de serviços aceita o pedido do proprietário e envia proposta.
+**UC2.02 - Enviar proposta** - O prestador de serviços aceita o pedido do proprietário e envia proposta.
 
 **UC2.03 - Carregar fatura** - O prestador de serviços carrega a fatura relativa ao serviço realizado.
 
-**UC2.04 – Lista Serviços** - O prestador de serviços lista todos os serviços.
+**UC2.04 – Listar Serviços** - O prestador de serviços lista todos os serviços.
 
 **UC2.05 - Carregar recibo** - O prestador de serviços carrega o recibo relativo ao pagamento efetuado pelo proprietário.
 
