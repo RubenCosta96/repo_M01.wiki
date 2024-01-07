@@ -7,7 +7,7 @@ Os vários componentes funcionais têm requisitos técnicos diferentes. Neste pr
 É também necessário criar um servidor de base de dados, para o efeito será utilizado a plataforma MYSQL.</br>
 Estas escolha foram realizadas de forma que a plataforma “HomeCare Solutions” seja intuitiva, segura e rápida tendo em conta o custo benefício das diversas plataformas disponíveis. 
 
-![Desenhofunc](https://github.com/RubenCosta96/repo_M01/assets/120483584/3af5ec27-0350-4d06-99fe-d988bc4de55c)
+![Estrutura](https://github.com/RubenCosta96/repo_M01/assets/120483584/8ace3154-1fe3-4de3-a9e9-88ee8d215a31)
 
 ## Preparação do Product Backlog (PB)
 
