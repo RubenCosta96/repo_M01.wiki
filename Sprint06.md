@@ -49,14 +49,14 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 
 
 
-### Testes de Aceitação para US2.3a Envia proposta (Envia Proposta)
+### Testes de Aceitação para US2.02a Envia proposta (Envia Proposta)
 - Preencher o formulário de proposta e submetê-lo.
 - Verificar que a proposta submetida está associada ao prestador de serviços correto.
 - Confirmar que os detalhes da proposta estão corretos.
 - Verificar se os documentos anexados foram carregados com sucesso.
 - Garantir que o processo de submissão atualiza a data e hora.
 
-### Testes de Aceitação para US2.3b Salva como rascunho (Envia Proposta)
+### Testes de Aceitação para US2.02b Salva como rascunho (Envia Proposta)
 - Preencher o formulário de proposta e salvá-lo como rascunho.
 - Aceder ao rascunho salvo e confirmar que os dados estão retidos.
 - Editar o rascunho e verificar se as alterações são refletidas.
@@ -70,11 +70,11 @@ A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso qu
 | 1.03 Aceitar Proposta |1.03a Verificação da Proposta | FB  | 2d | x |
 | 1.03 Aceitar Proposta |1.03b Recusa da Proposta | A1  | 3d | x |
 | 1.03 Aceitar Proposta |1.03c Aceitação da Proposta | A2 | 3d |  |
-| 2.02 Enviar Proposta| 2.3a Envia proposta        | BF      | 3d         | X     |
-| 2.02 Enviar Proposta| 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
-| 2.02 Enviar Proposta| 2.3c Edita rascunho        | A2      | 1d         |       |
-| 2.02 Enviar Proposta| 2.3d Anexa documentos      | BF, A3  | 2d         |       |
-| 2.02 Enviar Proposta| 2.3e Cancela envio         | A4      | 4h         |       |
+| 2.02 Enviar Proposta| 2.02a Envia proposta        | BF      | 3d         | X     |
+| 2.02 Enviar Proposta| 2.02b Guarda como rascunho  | A1, A2  | 2d         | X     |
+| 2.02 Enviar Proposta| 2.02c Edita rascunho        | A2      | 1d         |       |
+| 2.02 Enviar Proposta| 2.02d Anexa documentos      | BF, A3  | 2d         |       |
+| 2.02 Enviar Proposta| 2.02e Cancela envio         | A4      | 4h         |       |
 
 ## Mockups da interface
 
@@ -84,7 +84,7 @@ A próxima figura apresenta a maquete para o caso de uso "Aceita Proposta". O ut
 
 ![image](https://github.com/RubenCosta96/repo_M01/assets/120483588/6d6d197a-bb64-44be-961c-cd271e5a252a)
 
-### Mockup para o US2.03
+### Mockup para o US2.02
 
 A próxima figura apresenta o mockup para o caso de uso "Envio de proposta". O prestador de serviços terá acesso à sua lista de pedidos recebidos, no qual irá selecionar o pedido ao qual deseja enviar a proposta. Na página de envio da proposta o mesmo terá disponível os dados do cliente, os seus dados assim como o tipo de serviço a realizar relativo ao pedido. Nessa mesma página do lado direito o prestador irá preencher a tabela com os "Tipo de Serviço" necessários para a realização do pedido assim como a "Duração prevista", seguida do "Valor(c/IVA)" e finalmente algumas "Observações" necessárias quanto aos tipo de serviços realizados. Tem ainda a possibilidade de adicionar algum tipo de "Observações gerais" no final da tabela em caso de necessidade. Caso esteja como deseja pode então prosseguir para o "Enviar proposta".
 
