@@ -49,6 +49,8 @@ O caso de uso "Receção de pagamento" deve ser implementado por um servidor de 
 
 **UC2.05 - Carregar recibo** - O prestador de serviços carrega o recibo relativo ao pagamento efetuado pelo proprietário.
 
+**UC2.06 - Listar Pedidos** - O prestador de serviços lista todos os pedidos.
+
 ### Caso de uso Painel de administrador(UC3.#)
 
 O diagrama seguinte apresenta o caso de uso para a componente de “Painel de Administração”.
