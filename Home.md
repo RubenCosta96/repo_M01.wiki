@@ -3,7 +3,7 @@ Bem-vindo ao wiki da HomeCare Solutions
 
 # HomeCare Solutions Wiki
 
-O objetivo deste projeto é desenvolver um software de solução que facilita o contacto entre os prestadores de serviços e os clientes.
+O propósito fundamental deste projeto é o desenvolvimento de um software cujo objetivo é simplificar e otimizar a interação entre os prestadores de serviços especializados e os seus potenciais clientes. Este software visa atender às necessidades emergentes no setor de manutenção residencial, proporcionando uma plataforma eficiente e intuitiva para conectar de forma rápida e eficaz os profissionais especializados e os indivíduos que necessitam os serviços de reparação nas suas propriedades.
 
 ![HomeCare Solutions](https://github.com/RubenCosta96/AMS/assets/120483588/10fbd442-b9ee-48ed-a619-5d41cb0488a3)
 
