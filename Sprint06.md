@@ -29,9 +29,9 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 -   Tentar recusar uma proposta e verificar se o sistema trata a recusa corretamente.
 -   Garantir que a recusa é registrada e comunicada de maneira clara.
 
-## Enviar Proposta (UC2.03)
+## Enviar Proposta (UC2.02)
 
-### Narrativa do UC2.03 - Envia Proposta
+### Narrativa do UC2.02 - Envia Proposta
 
 |   Fluxo Básico   | Fluxo Alternativo     |
 |----------|------|
@@ -40,12 +40,12 @@ Cada História de Utilizador forma um item de trabalho que tem um valor claro pa
 | 3. Anexa documentos relevantes que suportam a proposta. | A3. Anexa documentos adicionais. |
 | 4. Revê e confirma o envio da proposta. | A4. Cancela o processo de envio. |
 
-### User stories para UC2.03
-- **US2.3a** Como prestador de serviços, quero enviar uma proposta ao cliente para apresentar as minhas condições sobre o serviço.  
-- **US2.3b** Como prestador de serviços, quero ter a opção de guardar uma proposta como rascunho.  
-- **US2.3c** Como prestador de serviços, quero editar uma proposta guardada para efetuar atualizações ou correções.  
-- **US2.3d** Como prestador de serviços, quero anexar documentos relevantes à minha proposta para oferecer informações adicionais ao cliente.  
-- **US2.3e** Como prestador de serviços, quero ter a opção de cancelar o processo de envio da proposta se necessário.  
+### User stories para UC2.02
+- **US2.02a** Como prestador de serviços, quero enviar uma proposta ao cliente para apresentar as minhas condições sobre o serviço.  
+- **US2.02b** Como prestador de serviços, quero ter a opção de guardar uma proposta como rascunho.  
+- **US2.02c** Como prestador de serviços, quero editar uma proposta guardada para efetuar atualizações ou correções.  
+- **US2.02d** Como prestador de serviços, quero anexar documentos relevantes à minha proposta para oferecer informações adicionais ao cliente.  
+- **US2.02e** Como prestador de serviços, quero ter a opção de cancelar o processo de envio da proposta se necessário.  
 
 
 
@@ -70,11 +70,11 @@ A tabela a seguir inclui todas as histórias de utilizadores dos casos de uso qu
 | 1.03 Aceitar Proposta |1.03a Verificação da Proposta | FB  | 2d | x |
 | 1.03 Aceitar Proposta |1.03b Recusa da Proposta | A1  | 3d | x |
 | 1.03 Aceitar Proposta |1.03c Aceitação da Proposta | A2 | 3d |  |
-| 2.03 Enviar Proposta| 2.3a Envia proposta        | BF      | 3d         | X     |
-| 2.03 Enviar Proposta| 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
-| 2.03 Enviar Proposta| 2.3c Edita rascunho        | A2      | 1d         |       |
-| 2.03 Enviar Proposta| 2.3d Anexa documentos      | BF, A3  | 2d         |       |
-| 2.03 Enviar Proposta| 2.3e Cancela envio         | A4      | 4h         |       |
+| 2.02 Enviar Proposta| 2.3a Envia proposta        | BF      | 3d         | X     |
+| 2.02 Enviar Proposta| 2.3b Guarda como rascunho  | A1, A2  | 2d         | X     |
+| 2.02 Enviar Proposta| 2.3c Edita rascunho        | A2      | 1d         |       |
+| 2.02 Enviar Proposta| 2.3d Anexa documentos      | BF, A3  | 2d         |       |
+| 2.02 Enviar Proposta| 2.3e Cancela envio         | A4      | 4h         |       |
 
 ## Mockups da interface
 
